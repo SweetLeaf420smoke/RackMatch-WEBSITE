@@ -1,4 +1,4 @@
-# RackMatch leads — updated 2026-11-29 01:15 UTC
+# RackMatch leads — updated 2026-11-29 13:22 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
@@ -8,14 +8,14 @@
 
 ## Threads (newest first)
 
-- Thu, 26 Nov 2026 | Level1Techs | [Im pretty stoked with the R36MAX and R36s both have two models and doing good and price of one trimui Brick/smart pro. just the stock sd cards though](https://forum.level1techs.com/t/im-pretty-stoked-with-the-r36max-and-r36s-both-have-two-models-and-doing-good-and-price-of-one-trimui-brick-smart-pro-just-the-stock-sd-cards-though/261165) | battery
-  > yeah pretty much they need their own thread and worthy…tales of more ciggarettes and coffee the game console one is some cheap 20 dollar stuff and corrupted the stock sd card in like 3 days i got it so i went walmart bought a card reader and the onn 128gb v30 printed sdxc adapter one, they had scandisk ultra but was expensive so no didn’t put a scandisk in it but the onn and patriot 64gb are prett
-- Thu, 26 Nov 2026 | Level1Techs | [Gigabyte MZ33-CP1 12VSB is not required to be connected](https://forum.level1techs.com/t/gigabyte-mz33-cp1-12vsb-is-not-required-to-be-connected/261166) | power supply
-  > @mjp111 Hello, I had the same question but couldn’t find an answer. After asking Gigabyte’s official support, they gave me the following response: The 12VSB standby power connector on the Gigabyte MZ33-CP1 motherboard is not required to be connected. Leaving this power connector unconnected will not cause any issues. This power connector is intended for use with OCP 3.0 12VSB power enhancement. If
+- Sun, 29 Nov 2026 | STH | [FS: [US-FL]  ASRock Rack W680D4U-2L2T/G5 + i7-12700 combo / Kingston KSM48E40BD8KI-32HA 32GB DDR5 ECC RAM / WD Red SN700 2TB](https://forums.servethehome.com/index.php?threads/fs-us-fl-asrock-rack-w680d4u-2l2t-g5-i7-12700-combo-kingston-ksm48e40bd8ki-32ha-32gb-ddr5-ecc-ram-wd-red-sn700-2tb.56867/) | rack
+  > 
 - Sun, 29 Nov 2026 | STH | [8x 4090 motherboard recommendations](https://forums.servethehome.com/index.php?threads/8x-4090-motherboard-recommendations.44187/) | 4090
   > 
-- Sat, 28 Nov 2026 | STH | [[WTB] ASRock Rack ALTRAD8UD-1L2T (or ALTRAD8UD2-1L2Q) LGA4926 Ampere Altra motherboard](https://forums.servethehome.com/index.php?threads/wtb-asrock-rack-altrad8ud-1l2t-or-altrad8ud2-1l2q-lga4926-ampere-altra-motherboard.56769/) | rack
-  > 
+- Sun, 29 Nov 2026 | Level1Techs | [Stealth Living Room Gaming Setup](https://forum.level1techs.com/t/stealth-living-room-gaming-setup/261310) | gpu
+  > My family had this nice living room setup put in during a renovation. High end TV re-used from before, Hi-Fi audio, Surround (with Atmos support). I want to play video games on the big screen, but they won’t let me put a big gaming PC in the setup because of looks (fair enough). Living Room Side TV is a Sony A95L, Surround Receiver is a Marantz Cinema 40, these are the relevant pieces Gaming PC I 
+- Sun, 29 Nov 2026 | Level1Techs | [Looking to upgrade my desktop for graphics work and gaming under Linux.](https://forum.level1techs.com/t/looking-to-upgrade-my-desktop-for-graphics-work-and-gaming-under-linux/261300) | gpu, psu
+  > Current system: ASUS G11CD-EB71-GTX960 (Micro-ATX tower) Intel i7-6700 H110 motherboard NVIDIA GTX 960 2GB 16GB DDR4-2133 OEM 500W PSU 1TB SATA HDD CD/DVD writer I’d like to retain the tower, PSU, fans, HDD and optical drive unless there’s a good reason not to. I’m open to retaining or replacing the RAM. I’m particularly interested in strong graphics performance and selecting a CPU, GPU, motherboa
 - Sat, 28 Nov 2026 | STH | [[FS][EU] Server - ASUS WS W790 - 768GB RAM DDR5 - Intel QYFS - 70TB HDD - 2xRTX 3090](https://forums.servethehome.com/index.php?threads/fs-eu-server-asus-ws-w790-768gb-ram-ddr5-intel-qyfs-70tb-hdd-2xrtx-3090.55677/) | 3090
   > 
 - Sat, 28 Nov 2026 | Level1Techs | [PSU for dual R9700 build?](https://forum.level1techs.com/t/psu-for-dual-r9700-build/261283) | gpu, psu
