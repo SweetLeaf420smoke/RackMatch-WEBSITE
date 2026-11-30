@@ -1,15 +1,13 @@
-# RackMatch leads — updated 2026-11-29 22:40 UTC
+# RackMatch leads — updated 2026-11-30 08:17 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 7 matches
-- STH: ok, 20 items, 2 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
-- Sun, 29 Nov 2026 | STH | [FS: [US-FL]  ASRock Rack W680D4U-2L2T/G5 + i7-12700 combo / Kingston KSM48E40BD8KI-32HA 32GB DDR5 ECC RAM / WD Red SN700 2TB](https://forums.servethehome.com/index.php?threads/fs-us-fl-asrock-rack-w680d4u-2l2t-g5-i7-12700-combo-kingston-ksm48e40bd8ki-32ha-32gb-ddr5-ecc-ram-wd-red-sn700-2tb.56867/) | rack
-  > 
 - Sun, 29 Nov 2026 | STH | [AsRock Rack X470D4U MB Temp -29 C](https://forums.servethehome.com/index.php?threads/asrock-rack-x470d4u-mb-temp-29-c.56775/) | rack
   > 
 - Sun, 29 Nov 2026 | Level1Techs | [iPhone Duo lock screen complication column — worth waiting for on my next phone?](https://forum.level1techs.com/t/iphone-duo-lock-screen-complication-column-worth-waiting-for-on-my-next-phone/261315) | battery
@@ -22,7 +20,7 @@
   > I am not sure I am posting this in the right place. Looking to run local AI models at a home, mostly to experiment/not get left behind knowledge wise. Unfortunately I don’t make a lot of money in my current role and can’t really afford to take out loans/max out credit cards to buy a Epyc system with 4x R9700s or a cluster of Halo Strix Minisforums. What is killing me is that last year when the Min
 - Sat, 28 Nov 2026 | Level1Techs | [PSU for dual R9700 build?](https://forum.level1techs.com/t/psu-for-dual-r9700-build/261283) | gpu, psu
   > I’m finally finishing off purchasing parts for local AI rig, goals are listed below, but I haven’t finished purchasing everything. I grapped the GPUs before they shot up in price and some RAM (not before it shot up, unfortunately) and thermal paste. I’m picking up the motherboard tomorrow (Facebook market place sale). Everything else I’m on the trigger of getting. I know the PSU needs dual 12v 12v
-- Fri, 27 Nov 2026 | Level1Techs | [Low-budget GPU recommendations for local AI?](https://forum.level1techs.com/t/low-budget-gpu-recommendations-for-local-ai/261228) | gpu
-  > Hello, I have just this last week gotten stuck into the world of running LLMs locally. The Inkling 2 Mini announcement caught my eye and I have to say I’m impressed! I’ve been playing around with it via Unsloth, which seems fairly easy and nice to use. My current setup is a Ryzen 5800X3D, 32GB DDR4, and RTX 3070 8GB. While I’ve been pleasantly surprised with what I’m able to do with just 8GB of VR
-- Fri, 27 Nov 2026 | Level1Techs | [ASUS PRO WS WRX90 SAGE-SE Sudden power loss - halts](https://forum.level1techs.com/t/asus-pro-ws-wrx90-sage-se-sudden-power-loss-halts/261235) | gpu, psu
-  > Hey good people at L1 I’ve been trying a bunch of things and have had very mixed results with this board. After tackling a bunch of things like doing a firmware upgrade to support my Threadripper Pro 9965WX and getting everything setup for a win11 pro system I am currently stuck facing re-occuring power failures. Basically sudden loss of power with no warning whatsoever. I will describe some of th
+- Mon, 30 Nov 2026 | Level1Techs | [What Makes a Laptop Battery Report 100% One Minute and 7% the Next?](https://forum.level1techs.com/t/what-makes-a-laptop-battery-report-100-one-minute-and-7-the-next/261329) | battery
+  > My laptop battery has abruptly dropped from 100% to just 7% in under a minute. This is clearly not an accurate battery indicator. I am interested in understanding why this fluctuation occurs and whether it is due to my battery, incorrect calibration or drivers. 3 posts - 3 participants Read full topic
+- Mon, 30 Nov 2026 | Level1Techs | [Split Homelab Setup - DIY NAS + Local AI Server + Home Assistant (?)](https://forum.level1techs.com/t/split-homelab-setup-diy-nas-local-ai-server-home-assistant/261334) | 3090
+  > Devember 2026: From Synology to a DIY NAS + Local AI Homelab My first proper foray into homelabbing I’m an ML researcher by day, and I’ve wanted a local AI server for side projects for a while. I have a dual RTX 3090 desktop that I originally used for mining and Quest VR gaming, but I never got serious about turning it into a local AI environment. Devember feels like the right push to finally do i
