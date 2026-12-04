@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-04 01:03 UTC
+# RackMatch leads — updated 2026-12-04 13:53 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR HTTP Error 403: Forbidden
 - Level1Techs: ok, 30 items, 7 matches
-- STH: ok, 20 items, 2 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
@@ -12,8 +12,6 @@
   > Hello everybody, As part of a work project I am trying to set up a local AI server on the supermicro as-4125gs-tnrt. This is a powerful machine that can host up to 8 GPUs. We have bought this with the intention of gradually adding more powerful cards as our usage and needs increase. According to the supermico documentation the amd gpu is supported. The first pilot runs and configs we wanted to try
 - Wed, 02 Dec 2026 | Level1Techs | [Hosting Hermes on a server - how can I have it replace Claude desktop / code apps on my desktop?](https://forum.level1techs.com/t/hosting-hermes-on-a-server-how-can-i-have-it-replace-claude-desktop-code-apps-on-my-desktop/261434) | gpu
   > I set up Hermes agent on a somewhat complex server, but the important bits are this: 4 x Intel Arc Pro B60 GPU’s Bare metal Proxmox VM for Hermes to use as a sandbox Container to host Hermes itself along with tailscale and ntfy I can access the Hermes dashboard fine, but Hermes itself can’t see my desktop or other machines - which is good for security, but doesn’t work if I’m trying to replace the
-- Thu, 03 Dec 2026 | STH | [Well my two AMD V620 gpu's came in and had to move the build over to a 4U case.](https://forums.servethehome.com/index.php?threads/well-my-two-amd-v620-gpus-came-in-and-had-to-move-the-build-over-to-a-4u-case.55929/) | gpu
-  > 
 - Thu, 03 Dec 2026 | STH | [New Chinese PCIE Switch Board GPU Testing](https://forums.servethehome.com/index.php?threads/new-chinese-pcie-switch-board-gpu-testing.52488/) | gpu
   > 
 - Thu, 03 Dec 2026 | Level1Techs | [The little box of services](https://forum.level1techs.com/t/the-little-box-of-services/261500) | power supply
