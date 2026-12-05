@@ -1,15 +1,13 @@
-# RackMatch leads — updated 2026-12-05 07:43 UTC
+# RackMatch leads — updated 2026-12-05 17:13 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 8 matches
+- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
+- Level1Techs: ok, 30 items, 7 matches
 - STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
-- Wed, 02 Dec 2026 | Level1Techs | [as-4125gs-tnrt blob issue with 4x amd radeon ai pro r9700](https://forum.level1techs.com/t/as-4125gs-tnrt-blob-issue-with-4x-amd-radeon-ai-pro-r9700/261447) | gpu
-  > Hello everybody, As part of a work project I am trying to set up a local AI server on the supermicro as-4125gs-tnrt. This is a powerful machine that can host up to 8 GPUs. We have bought this with the intention of gradually adding more powerful cards as our usage and needs increase. According to the supermico documentation the amd gpu is supported. The first pilot runs and configs we wanted to try
 - Thu, 03 Dec 2026 | Level1Techs | [The little box of services](https://forum.level1techs.com/t/the-little-box-of-services/261500) | power supply
   > AI Disclosure: No AI was/is used for this. A human is behind it all. What started as simple curiosity and a bunch of parts left over from upgrades I’ve done to my main PC over the years, ended up with a “box of services” that I like the result of, so here we are. The hardware Most of the hardware of this rig is stuff I had gathering dust and never got around to sell or give away (the power supply,
 - Thu, 03 Dec 2026 | Level1Techs | [Strange Bios behavior, Asus WRX80E Sage SE wifi II, no post after bios save](https://forum.level1techs.com/t/strange-bios-behavior-asus-wrx80e-sage-se-wifi-ii-no-post-after-bios-save/261535) | gpu
