@@ -1,9 +1,9 @@
-# RackMatch leads — updated 2026-12-06 01:41 UTC
+# RackMatch leads — updated 2026-12-06 13:27 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 8 matches
+- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
+- Level1Techs: ok, 30 items, 9 matches
 - STH: ok, 20 items, 0 matches
 
 ## Threads (newest first)
@@ -18,6 +18,8 @@
   > Hello yall, I need help picking a new powerhouse laptop cause i turned my current one into a server cause it had so many issues that said it would be better use it as a server than a very annoying to use laptop, I have a couple of options i stuck between as yall will see i have money i have been putting a side for this so i just want to know what yall think and its my first even consider mac and t
 - Thu, 03 Dec 2026 | Level1Techs | [CPU Choice consideration : Framework 13 Pro](https://forum.level1techs.com/t/cpu-choice-consideration-framework-13-pro/261534) | battery
   > Hey there ! Looking for another view : I’m looking at the Framework Pro 13 with 16GB ram and 0.5 TB storage and I’m hesitating between the 2 low end CPUs : Intel Ultra 5 325 or AMD Ryzen AI 7 350 . I’m gonna use LMDE with I3wm, mostly with terminals (Alacritty + Input Mono) and some light office work, and several browsers, no big load. I’m trying to replace my X1 Carbon Gen6, that I’ve been using 
+- Sun, 06 Dec 2026 | Level1Techs | [Looking for advice on which local LLM model to choose for antique hardware (4GB+6GB Vram)](https://forum.level1techs.com/t/looking-for-advice-on-which-local-llm-model-to-choose-for-antique-hardware-4gb-6gb-vram/261603) | gpu
+  > Hi everyone I have two old laptops with Intel 6Gen 8GB DDR4 2400MHz , one has an 4GB Nvidia card and one has a 6GB Nvidia card. I have never setup a local LLM and my plan is to most likely use Hermes as an agent. (i have not yet compared the different ones yet) But i need to install some LLM’s to be able to actually use Hermes or what i might end up with. So my question to you at this forum with e
 - Sat, 05 Dec 2026 | Level1Techs | [AI Driven Homelab using LID](https://forum.level1techs.com/t/ai-driven-homelab-using-lid/261601) | ups
   > AI Disclosure: AI is being used in the implementation, and this project promotes productive usage of Agentic Workflows. I don’t use AI for write-ups or human-human reports, but I sometimes use AI to build visualizations etc. Goals / acceptance Criteria: A package or recipe to start a LID homelab. What a packaged bundle of software and specs will deliver: SWE KIT task / work planning / scheduling a
 - Fri, 04 Dec 2026 | Level1Techs | [Two Years of Troubleshooting Intermittent Post Issues, Turns Out to be Funky USB 3 SATA Dock](https://forum.level1techs.com/t/two-years-of-troubleshooting-intermittent-post-issues-turns-out-to-be-funky-usb-3-sata-dock/261566) | gpu, psu
