@@ -1,8 +1,8 @@
-# RackMatch leads — updated 2026-12-06 13:27 UTC
+# RackMatch leads — updated 2026-12-06 22:46 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
+- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 9 matches
 - STH: ok, 20 items, 0 matches
 
@@ -12,12 +12,12 @@
   > AI Disclosure: No AI was/is used for this. A human is behind it all. What started as simple curiosity and a bunch of parts left over from upgrades I’ve done to my main PC over the years, ended up with a “box of services” that I like the result of, so here we are. The hardware Most of the hardware of this rig is stuff I had gathering dust and never got around to sell or give away (the power supply,
 - Thu, 03 Dec 2026 | Level1Techs | [Strange Bios behavior, Asus WRX80E Sage SE wifi II, no post after bios save](https://forum.level1techs.com/t/strange-bios-behavior-asus-wrx80e-sage-se-wifi-ii-no-post-after-bios-save/261535) | gpu
   > I am having the same issue with two of these boards, both brand new. If I reset the bios, it will post as expected, F1 to enter bios, etc. If I save and exit the bios, no matter what I do or do not change (Even if I change nothing), the board will not post again. Rather it will hang at B4 or go to a 00. Both CPU’s are new 5995WX that work in another board without issue. Does the same thing even if
-- Thu, 03 Dec 2026 | Level1Techs | [NVDriver by Quixi AI: A clean-room, open-source Linux kernel driver for NVIDIA GPUs](https://forum.level1techs.com/t/nvdriver-by-quixi-ai-a-clean-room-open-source-linux-kernel-driver-for-nvidia-gpus/261489) | gpu
-  > Very interesting. I like what it promises, but hate that it was written in Rust. I downloaded this before it disappears. There may be a solution to run V100’s beyond the Nvidia closing window. nvdriver (nvidia_rs.ko) is a clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs - built to be a drop-in replacement for NVIDIA’s proprietary kernel driver while giving you back full 
 - Thu, 03 Dec 2026 | Level1Techs | [Help picking new powerhouse laptop](https://forum.level1techs.com/t/help-picking-new-powerhouse-laptop/261494) | battery
   > Hello yall, I need help picking a new powerhouse laptop cause i turned my current one into a server cause it had so many issues that said it would be better use it as a server than a very annoying to use laptop, I have a couple of options i stuck between as yall will see i have money i have been putting a side for this so i just want to know what yall think and its my first even consider mac and t
 - Thu, 03 Dec 2026 | Level1Techs | [CPU Choice consideration : Framework 13 Pro](https://forum.level1techs.com/t/cpu-choice-consideration-framework-13-pro/261534) | battery
   > Hey there ! Looking for another view : I’m looking at the Framework Pro 13 with 16GB ram and 0.5 TB storage and I’m hesitating between the 2 low end CPUs : Intel Ultra 5 325 or AMD Ryzen AI 7 350 . I’m gonna use LMDE with I3wm, mostly with terminals (Alacritty + Input Mono) and some light office work, and several browsers, no big load. I’m trying to replace my X1 Carbon Gen6, that I’ve been using 
+- Sun, 06 Dec 2026 | Level1Techs | [vGPU on NVIDIA Free At Last: Introducing Open-IOV vGSP](https://forum.level1techs.com/t/vgpu-on-nvidia-free-at-last-introducing-open-iov-vgsp/261635) | gpu
+  > Hey all, wanted to share a project I’ve been working on I call “virtual GSP” - it’s a free program and it lets you virtualize NVIDIA GPUs. Please come have a look and consider joining our Discord! It’s a BSD-3-Clause userspace project with GPL-2.0 Linux kernel modules. PRs, hardware reports, and discussions are welcome. vgpu.io vGPU on NVIDIA Free At Last: Introducing Open-IOV virtual GPU System P
 - Sun, 06 Dec 2026 | Level1Techs | [Looking for advice on which local LLM model to choose for antique hardware (4GB+6GB Vram)](https://forum.level1techs.com/t/looking-for-advice-on-which-local-llm-model-to-choose-for-antique-hardware-4gb-6gb-vram/261603) | gpu
   > Hi everyone I have two old laptops with Intel 6Gen 8GB DDR4 2400MHz , one has an 4GB Nvidia card and one has a 6GB Nvidia card. I have never setup a local LLM and my plan is to most likely use Hermes as an agent. (i have not yet compared the different ones yet) But i need to install some LLM’s to be able to actually use Hermes or what i might end up with. So my question to you at this forum with e
 - Sat, 05 Dec 2026 | Level1Techs | [AI Driven Homelab using LID](https://forum.level1techs.com/t/ai-driven-homelab-using-lid/261601) | ups
