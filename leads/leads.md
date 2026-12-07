@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-07 08:04 UTC
+# RackMatch leads — updated 2026-12-07 21:51 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
 - Level1Techs: ok, 30 items, 7 matches
-- STH: ok, 20 items, 0 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
@@ -18,6 +18,8 @@
   > Hi everyone I have two old laptops with Intel 6Gen 8GB DDR4 2400MHz , one has an 4GB Nvidia card and one has a 6GB Nvidia card. I have never setup a local LLM and my plan is to most likely use Hermes as an agent. (i have not yet compared the different ones yet) But i need to install some LLM’s to be able to actually use Hermes or what i might end up with. So my question to you at this forum with e
 - Sat, 05 Dec 2026 | Level1Techs | [AI Driven Homelab using LID](https://forum.level1techs.com/t/ai-driven-homelab-using-lid/261601) | ups
   > AI Disclosure: AI is being used in the implementation, and this project promotes productive usage of Agentic Workflows. I don’t use AI for write-ups or human-human reports, but I sometimes use AI to build visualizations etc. Goals / acceptance Criteria: A package or recipe to start a LID homelab. What a packaged bundle of software and specs will deliver: SWE KIT task / work planning / scheduling a
+- Mon, 07 Dec 2026 | STH | [CORSAIR SF750 Modular Platinum PSU -$80 AMZN](https://forums.servethehome.com/index.php?threads/corsair-sf750-modular-platinum-psu-80-amzn.56927/) | psu
+  > 
 - Fri, 04 Dec 2026 | Level1Techs | [Two Years of Troubleshooting Intermittent Post Issues, Turns Out to be Funky USB 3 SATA Dock](https://forum.level1techs.com/t/two-years-of-troubleshooting-intermittent-post-issues-turns-out-to-be-funky-usb-3-sata-dock/261566) | gpu, psu
   > So my issues started over two years ago with a Ryzen 5800X3D, ROG B550 and a Aliexpress 5700XT Randomly PC would hang on post with GPU light illuminated. Would only do it after a cold start and was off for a while Stopped doing it for a bit Did it again, this time killing the PSU switch and letting it reset did not fix the issues like it did previously. Moved it to a work bench and it posted. move
 - Fri, 04 Dec 2026 | Level1Techs | [Heavily considering an RSV-H424 case, but I have two questions before I pull the trigger](https://forum.level1techs.com/t/heavily-considering-an-rsv-h424-case-but-i-have-two-questions-before-i-pull-the-trigger/261568) | rack, redundancy
