@@ -1,16 +1,14 @@
-# RackMatch leads — updated 2026-12-13 13:26 UTC
+# RackMatch leads — updated 2026-12-14 06:26 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 6 matches
-- STH: ok, 20 items, 2 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
 - Sun, 13 Dec 2026 | STH | [[FS][USA-HOU-TX] Lot of 11 Supermicro Storage Chassis, Singles or Cheap Lot: SC826 12-Bay, SC216 24-Bay | 7 w/ Mobo+CPU+PSU, 4 Empty LOCAL PICKUP ONLY](https://forums.servethehome.com/index.php?threads/fs-usa-hou-tx-lot-of-11-supermicro-storage-chassis-singles-or-cheap-lot-sc826-12-bay-sc216-24-bay-7-w-mobo-cpu-psu-4-empty-local-pickup-only.56960/) | psu
-  > 
-- Sun, 13 Dec 2026 | STH | [Asrock rack stuck at "29" during post](https://forums.servethehome.com/index.php?threads/asrock-rack-stuck-at-29-during-post.56931/) | rack
   > 
 - Sun, 13 Dec 2026 | Level1Techs | [Buy 2nd 3090 or 2x r9700 pro](https://forum.level1techs.com/t/buy-2nd-3090-or-2x-r9700-pro/262024) | 3090
   > I have a 3090/3080ti in my Ai rig right now. I am considering grabbing another 3090 or buying 2x r9700 pros. Qwen 4-35B-A3B probably Strata or Lm Studio. Comfyui…. Q8 256k shooting for and want accurate code generation. Fp16 worth it? Or Q8 good enough? I am told the longer the context runs the Q8 or higher is better? Or would it be better to leave the 3090/3080ti in one rig and throw 2x r9700 pro
@@ -20,7 +18,7 @@
   > I haven’t been paying attention to the hardware market for a while now and I’ll need some help finding a system that can meet these requirements: Targeting a 7-10w idle power draw, but less than half as much would be ideal. $520 is the hard limit, including PSU, adapters and storage. I will likely be spending a large chunk of that on a SATAII ssd, because I already have one available for a mirror.
 - Sat, 12 Dec 2026 | Level1Techs | [Powering SAS drives with SATA adapters](https://forum.level1techs.com/t/powering-sas-drives-with-sata-adapters/262012) | power cable, psu
   > Greetings! I just upgraded my Proxmox server with 4x 10TB Seagate Exos SAS drives, and an accompanying LSI 9300-16I HBA card. I learned that SAS drives won’t power on from a normal SATA power cable, even with a SATA to SAS adapter. Here is how I solved it. HBA: ebay.com Pardon Our Interruption... I used these adapters so that I could use my normal SATA power from my BeQuiet 850w modular PSU: the M
-- Fri, 11 Dec 2026 | Level1Techs | [Profiling and tuning llama.cpp & whisper.cpp Vulkan shaders on AMD RDNA 2/3, Intel Arc, and APUs](https://forum.level1techs.com/t/profiling-and-tuning-llama-cpp-whisper-cpp-vulkan-shaders-on-amd-rdna-2-3-intel-arc-and-apus/261952) | gpu
-  > I have been profiling ggml-vulkan ( llama.cpp and whisper.cpp ) on Linux with GGML_VK_PERF_LOGGER=1 and RADV_DEBUG=shaderstats to find where consumer non-NVIDIA GPUs lose speed compared to CUDA and ROCm, then turning those findings into small, validation-clean patches for upstream. Docs, GPU guides, and patches are up on the vk-evolve site and GitHub repo . Measured results so far (AMD RX 6800 XT 
-- Fri, 11 Dec 2026 | Level1Techs | [Bosgame M5 Max](https://forum.level1techs.com/t/bosgame-m5-max/261942) | 5090, gpu
-  > I recently got Bosgame M5 Max for 6 grand. Partly finance it by selling 5090 that I bought when it was released. Installed Qwen4 with llama via Vulkan to test, here are Qwen4-35B-A3B on Strix Halo (Ryzen AI Max+ PRO 495, 192 GB): llama.cpp Vulkan, ~40 tok/s at Q8 with MTP Hardware / OS AMD Ryzen AI Max+ PRO 495 (Radeon 8065S iGPU, gfx1151), 192 GB unified memory Debian 13 (trixie), kernel 7.3.4 fr
+- Mon, 14 Dec 2026 | Level1Techs | [llama.cpp on a GTX 1080 Ti: Vulkan decoded faster than CUDA on every model tested, and CUDA ran near CPU speed](https://forum.level1techs.com/t/llama-cpp-on-a-gtx-1080-ti-vulkan-decoded-faster-than-cuda-on-every-model-tested-and-cuda-ran-near-cpu-speed/262067) | gpu
+  > Same model, same flags, same llama.cpp commit (b12977), two official builds, one GTX 1080 Ti (sm_61). Only the binary changed. ``` ZAYA1.5-8B Q5_K_M CUDA 11.84 Vulkan 59.89 5.06x Qwen4 35B-A3B IQ2_XXS CUDA 8.73 Vulkan 17.03 1.95x Inkling 2 Mini Q3_K_XL CUDA 8.80 Vulkan 13.32 1.51x Gemma 4 12B Q4_K_M CUDA 25.59 Vulkan 31.37 1.23x Qwen3.8-27B IQ2_M CUDA 2.33 Vulkan 2.70 1.16x ``` Prefill inverts on 
+- Mon, 14 Dec 2026 | Level1Techs | [12VHPWR current imbalance/melting solved?](https://forum.level1techs.com/t/12vhpwr-current-imbalance-melting-solved/262066) | gpu
+  > We Might Have Finally Fixed 12VHPWR A pretty fascinating solution. Essentially, he’s improved the current balance across all the wires by increasing their resistance in a controlled manner. This minimizes the effect of uncontrolled variance in contact resistance on the total resistance of each wire and therefore on the current. Kind of crazy that we need something like this, as opposed to the GPU 
