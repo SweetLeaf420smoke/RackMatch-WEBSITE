@@ -1,17 +1,19 @@
-# RackMatch leads — updated 2026-12-16 03:43 UTC
+# RackMatch leads — updated 2026-12-16 15:22 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 9 matches
-- STH: ok, 20 items, 2 matches
+- Level1Techs: ok, 30 items, 10 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
 - Wed, 16 Dec 2026 | STH | [Brocade ICX6610 - Do I need 2 PSUs/Fans?](https://forums.servethehome.com/index.php?threads/brocade-icx6610-do-i-need-2-psus-fans.35752/) | psus
   > 
-- Tue, 15 Dec 2026 | STH | [FS: [US-FL]  ASRock Rack W680D4U-2L2T/G5 + i7-12700 combo / Kingston KSM48E40BD8KI-32HA 32GB DDR5 ECC RAM / WD Red SN700 2TB](https://forums.servethehome.com/index.php?threads/fs-us-fl-asrock-rack-w680d4u-2l2t-g5-i7-12700-combo-kingston-ksm48e40bd8ki-32ha-32gb-ddr5-ecc-ram-wd-red-sn700-2tb.56867/) | rack
-  > 
+- Wed, 16 Dec 2026 | Level1Techs | [Help me pick a new laptop for as a thin client (and more)](https://forum.level1techs.com/t/help-me-pick-a-new-laptop-for-as-a-thin-client-and-more/262145) | battery
+  > Hi all, I’m replacing my 2023 G14 with something lighter and better on battery (using those proceeds to fund this laptop). The new laptop’s main job is acting as a thin client back to my home lab: remote in over Tailscale into a Threadripper 9960X / R9700 rig running CachyOS, plus writing, Zoom, Obsidian and reading research PDFs. Heavy work (local LLMs, archivist summaries, gaming) stays on the r
+- Wed, 16 Dec 2026 | Level1Techs | [First computer build! (Dual R9700 build)](https://forum.level1techs.com/t/first-computer-build-dual-r9700-build/262148) | gpu
+  > ROG Crosshair VIII Dark Hero x570 mobo AMD Ryzen 9 5900XT 2 TB SSD Patriot Viper Elite II 64GB (2 x 32GB) 288-Pin PC RAM DDR4 3200 ASRock R9700 Sapphire R9700 ASRock Challenger 360 (free gift with ASRock GPU purchase from Newegg) SAMA P1200 1200W Platinum ATX 3.1 MONTECH AIR 903 MAX This was my first ever build. I’ve only ever done ssds, hdds, and RAM. It was nerve wracking and required a lot of h
 - Tue, 15 Dec 2026 | Level1Techs | [Qwen 3.8 flash next vs deepseek flash 4.1 1214](https://forum.level1techs.com/t/qwen-3-8-flash-next-vs-deepseek-flash-4-1-1214/262121) | gpu
   > I send my most interactive work to a 3.8 flash next machine with an rtx pro 6000. Loaded fully into vram with basalt I am pulling 300 t/s single stream decode. I’m considering putting together a 256gb ddr5 box and moving the GPU there to load basalt with deepseek flash 1214. Looks like I’ll get about 120 t/s single stream. The ram isn’t cheap but it’s much cheaper than grabbing 3 more GPUs for tp 
 - Tue, 15 Dec 2026 | Level1Techs | [HDMI 2.1 KVM: Mac HDMI audio silent at 4K 165Hz unless a Windows PC set up the link first](https://forum.level1techs.com/t/hdmi-2-1-kvm-mac-hdmi-audio-silent-at-4k-165hz-unless-a-windows-pc-set-up-the-link-first/262129) | 5090
@@ -26,7 +28,5 @@
   > Figured I would spin up a thread and see if I can catch any other Mac users. I’ve built a SwiftUI GUI for Incoai’s Splash inference server: GitHub - cjosie/SplashGUI: SwiftUI GUI for Splash Inference Server. · GitHub I didn’t know Incoai had their own GUI app already (splash-app, available via github or homebrew with brew install --cask splash-app ), and I don’t like it’s layout, so I’ve kept work
 - Mon, 14 Dec 2026 | Level1Techs | [Shared VRAM across Nvidia and AMD GPU in same PC](https://forum.level1techs.com/t/shared-vram-across-nvidia-and-amd-gpu-in-same-pc/262092) | gpu
   > Tom's Hardware – 14 Dec 26 Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one... Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM. 3 posts - 3 participants Read full topic
-- Mon, 14 Dec 2026 | Level1Techs | [Need help testing my open source app](https://forum.level1techs.com/t/need-help-testing-my-open-source-app/262090) | gpu
-  > I’ve spent the better part of 2026 building an open-source app called SRS – System Report Search. I’ve always wanted something like SIV64X as a native Linux app, and this one is SIV on steroids. I didn’t want to post about it until it was stable and working well on my own PC. It’s GPL-3.0, so you can read all the source on my GitHub. Download: AUR (srs-sysinfo), .deb, .rpm, Flatpak, AppImage or ta
 - Mon, 14 Dec 2026 | Level1Techs | [12VHPWR current imbalance/melting solved?](https://forum.level1techs.com/t/12vhpwr-current-imbalance-melting-solved/262066) | gpu
   > We Might Have Finally Fixed 12VHPWR A pretty fascinating solution. Essentially, he’s improved the current balance across all the wires by increasing their resistance in a controlled manner. This minimizes the effect of uncontrolled variance in contact resistance on the total resistance of each wire and therefore on the current. Kind of crazy that we need something like this, as opposed to the GPU 
