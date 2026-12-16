@@ -1,13 +1,17 @@
-# RackMatch leads — updated 2026-12-16 15:22 UTC
+# RackMatch leads — updated 2026-12-16 23:02 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 10 matches
-- STH: ok, 20 items, 1 matches
+- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
+- Level1Techs: ok, 30 items, 9 matches
+- STH: ok, 20 items, 3 matches
 
 ## Threads (newest first)
 
+- Wed, 16 Dec 2026 | STH | [[FS] HP t610 Thin Client Mini PCs - Tested & Working - $25 each - No HDD / No Power Supply](https://forums.servethehome.com/index.php?threads/fs-hp-t610-thin-client-mini-pcs-tested-working-25-each-no-hdd-no-power-supply.56879/) | power supply
+  > 
+- Wed, 16 Dec 2026 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
+  > 
 - Wed, 16 Dec 2026 | STH | [Brocade ICX6610 - Do I need 2 PSUs/Fans?](https://forums.servethehome.com/index.php?threads/brocade-icx6610-do-i-need-2-psus-fans.35752/) | psus
   > 
 - Wed, 16 Dec 2026 | Level1Techs | [Help me pick a new laptop for as a thin client (and more)](https://forum.level1techs.com/t/help-me-pick-a-new-laptop-for-as-a-thin-client-and-more/262145) | battery
@@ -28,5 +32,3 @@
   > Figured I would spin up a thread and see if I can catch any other Mac users. I’ve built a SwiftUI GUI for Incoai’s Splash inference server: GitHub - cjosie/SplashGUI: SwiftUI GUI for Splash Inference Server. · GitHub I didn’t know Incoai had their own GUI app already (splash-app, available via github or homebrew with brew install --cask splash-app ), and I don’t like it’s layout, so I’ve kept work
 - Mon, 14 Dec 2026 | Level1Techs | [Shared VRAM across Nvidia and AMD GPU in same PC](https://forum.level1techs.com/t/shared-vram-across-nvidia-and-amd-gpu-in-same-pc/262092) | gpu
   > Tom's Hardware – 14 Dec 26 Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one... Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM. 3 posts - 3 participants Read full topic
-- Mon, 14 Dec 2026 | Level1Techs | [12VHPWR current imbalance/melting solved?](https://forum.level1techs.com/t/12vhpwr-current-imbalance-melting-solved/262066) | gpu
-  > We Might Have Finally Fixed 12VHPWR A pretty fascinating solution. Essentially, he’s improved the current balance across all the wires by increasing their resistance in a controlled manner. This minimizes the effect of uncontrolled variance in contact resistance on the total resistance of each wire and therefore on the current. Kind of crazy that we need something like this, as opposed to the GPU 
