@@ -1,9 +1,9 @@
-# RackMatch leads — updated 2026-12-16 23:02 UTC
+# RackMatch leads — updated 2026-12-17 05:49 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
-- Level1Techs: ok, 30 items, 9 matches
+- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- Level1Techs: ok, 30 items, 10 matches
 - STH: ok, 20 items, 3 matches
 
 ## Threads (newest first)
@@ -11,8 +11,6 @@
 - Wed, 16 Dec 2026 | STH | [[FS] HP t610 Thin Client Mini PCs - Tested & Working - $25 each - No HDD / No Power Supply](https://forums.servethehome.com/index.php?threads/fs-hp-t610-thin-client-mini-pcs-tested-working-25-each-no-hdd-no-power-supply.56879/) | power supply
   > 
 - Wed, 16 Dec 2026 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
-  > 
-- Wed, 16 Dec 2026 | STH | [Brocade ICX6610 - Do I need 2 PSUs/Fans?](https://forums.servethehome.com/index.php?threads/brocade-icx6610-do-i-need-2-psus-fans.35752/) | psus
   > 
 - Wed, 16 Dec 2026 | Level1Techs | [Help me pick a new laptop for as a thin client (and more)](https://forum.level1techs.com/t/help-me-pick-a-new-laptop-for-as-a-thin-client-and-more/262145) | battery
   > Hi all, I’m replacing my 2023 G14 with something lighter and better on battery (using those proceeds to fund this laptop). The new laptop’s main job is acting as a thin client back to my home lab: remote in over Tailscale into a Threadripper 9960X / R9700 rig running CachyOS, plus writing, Zoom, Obsidian and reading research PDFs. Heavy work (local LLMs, archivist summaries, gaming) stays on the r
@@ -26,8 +24,12 @@
   > AI Disclosure: No AI was used in the creation of this post or the project. In fact, I have not yet used AI for much of anything. Although, that is something I am starting to look into. So, for a online lab notebook I have one main goal in mind. I still use a vended router solution in the form of an ASUS RT-AX89X. I am going to attempt to replace that with the case and motherboard I have on hand he
 - Tue, 15 Dec 2026 | Level1Techs | [Bah Humbug - dead desktop](https://forum.level1techs.com/t/bah-humbug-dead-desktop/262132) | gpu, psu
   > The Zen 3 desktop I built in 2020 no longer boots. No video at all (not even BIOS). Have not yet opened up the box. (In the middle of replacing my kitchen, so this can wait.) Will wait for the AI bubble to end and hardware prices to drop, before the next upgrade, so want to do something minimal. Just for grins, asked Gemini for alternatives. Interim Workstation / Local AI Rig Upgrade Plan (Reusing
-- Mon, 14 Dec 2026 | Level1Techs | [llama.cpp on a GTX 1080 Ti: Vulkan decoded faster than CUDA on every model tested, and CUDA ran near CPU speed](https://forum.level1techs.com/t/llama-cpp-on-a-gtx-1080-ti-vulkan-decoded-faster-than-cuda-on-every-model-tested-and-cuda-ran-near-cpu-speed/262067) | gpu
-  > Same model, same flags, same llama.cpp commit (b12977), two official builds, one GTX 1080 Ti (sm_61). Only the binary changed. ``` ZAYA1.5-8B Q5_K_M CUDA 11.84 Vulkan 59.89 5.06x Qwen4 35B-A3B IQ2_XXS CUDA 8.73 Vulkan 17.03 1.95x Inkling 2 Mini Q3_K_XL CUDA 8.80 Vulkan 13.32 1.51x Gemma 4 12B Q4_K_M CUDA 25.59 Vulkan 31.37 1.23x Qwen3.8-27B IQ2_M CUDA 2.33 Vulkan 2.70 1.16x ``` Prefill inverts on 
+- Thu, 17 Dec 2026 | STH | [WTB 1-3 of ASRock Rack MT710-2T2O](https://forums.servethehome.com/index.php?threads/wtb-1-3-of-asrock-rack-mt710-2t2o.56990/) | rack
+  > 
+- Thu, 17 Dec 2026 | Level1Techs | [Which 1000w PSU is the best bang for the buck?](https://forum.level1techs.com/t/which-1000w-psu-is-the-best-bang-for-the-buck/262166) | power supply, psu, watt
+  > Hi all, I have to upgrade my PSU because I’ll need a 1000w PSU to run my new card. It’s an AMD 7900 XTX. But it’s the Powercolor Red Devil, so it has three 8-pin connectors. It’s a 355 watt card. It’s been a long time since I’ve bought a power supply, so I’m not sure if I’ll have to buy some extra cables too. I would just go with Seasonic and not even bother about the specs, but I’ve heard they’ve
+- Thu, 17 Dec 2026 | Level1Techs | [Overloading my old gaming PC as a homelab](https://forum.level1techs.com/t/overloading-my-old-gaming-pc-as-a-homelab/262181) | gpu
+  > AI Disclosure: I used claude to discuss how to achieve what I wanted with my server in terms of software choice, capabilities, and interactions. This includes the generation of a 29 page plan with manual snippets, examples, and explanations for functionality I did not understand. I used/am using this as a starting point to get started, learn, and build out my system Project: I’ve always had a bit 
 - Mon, 14 Dec 2026 | Level1Techs | [SplashGUI (Apple M3+ macOS AI Inference)](https://forum.level1techs.com/t/splashgui-apple-m3-macos-ai-inference/262100) | gpu
   > Figured I would spin up a thread and see if I can catch any other Mac users. I’ve built a SwiftUI GUI for Incoai’s Splash inference server: GitHub - cjosie/SplashGUI: SwiftUI GUI for Splash Inference Server. · GitHub I didn’t know Incoai had their own GUI app already (splash-app, available via github or homebrew with brew install --cask splash-app ), and I don’t like it’s layout, so I’ve kept work
 - Mon, 14 Dec 2026 | Level1Techs | [Shared VRAM across Nvidia and AMD GPU in same PC](https://forum.level1techs.com/t/shared-vram-across-nvidia-and-amd-gpu-in-same-pc/262092) | gpu
