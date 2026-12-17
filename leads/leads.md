@@ -1,9 +1,9 @@
-# RackMatch leads — updated 2026-12-17 15:04 UTC
+# RackMatch leads — updated 2026-12-17 20:33 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 11 matches
+- Level1Techs: ok, 30 items, 10 matches
 - STH: ok, 20 items, 3 matches
 
 ## Threads (newest first)
@@ -20,11 +20,11 @@
   > AI Disclosure: No AI was used in the creation of this post or the project. In fact, I have not yet used AI for much of anything. Although, that is something I am starting to look into. So, for a online lab notebook I have one main goal in mind. I still use a vended router solution in the form of an ASUS RT-AX89X. I am going to attempt to replace that with the case and motherboard I have on hand he
 - Tue, 15 Dec 2026 | Level1Techs | [Bah Humbug - dead desktop](https://forum.level1techs.com/t/bah-humbug-dead-desktop/262132) | gpu, psu
   > The Zen 3 desktop I built in 2020 no longer boots. No video at all (not even BIOS). Have not yet opened up the box. (In the middle of replacing my kitchen, so this can wait.) Will wait for the AI bubble to end and hardware prices to drop, before the next upgrade, so want to do something minimal. Just for grins, asked Gemini for alternatives. Interim Workstation / Local AI Rig Upgrade Plan (Reusing
+- Thu, 17 Dec 2026 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
+  > 
 - Thu, 17 Dec 2026 | STH | [WTB 1-3 of ASRock Rack MT710-2T2O](https://forums.servethehome.com/index.php?threads/wtb-1-3-of-asrock-rack-mt710-2t2o.56990/) | rack
   > 
-- Thu, 17 Dec 2026 | STH | [MSI GeForce RTX 4090 Gaming Trio 24GB](https://forums.servethehome.com/index.php?threads/msi-geforce-rtx-4090-gaming-trio-24gb.56995/) | 4090
-  > 
-- Thu, 17 Dec 2026 | STH | [Hiring: Sr. GPU Programmer - remote, $60-120/hr (CUDA, WebGPU, GLSL, C++)](https://forums.servethehome.com/index.php?threads/hiring-sr-gpu-programmer-remote-60-120-hr-cuda-webgpu-glsl-c.56993/) | gpu
+- Thu, 17 Dec 2026 | STH | [CORSAIR SF750 Modular Platinum PSU -$80 AMZN](https://forums.servethehome.com/index.php?threads/corsair-sf750-modular-platinum-psu-80-amzn.56927/) | psu
   > 
 - Thu, 17 Dec 2026 | Level1Techs | [Which 1000w PSU is the best bang for the buck?](https://forum.level1techs.com/t/which-1000w-psu-is-the-best-bang-for-the-buck/262166) | power supply, psu, watt
   > Hi all, I have to upgrade my PSU because I’ll need a 1000w PSU to run my new card. It’s an AMD 7900 XTX. But it’s the Powercolor Red Devil, so it has three 8-pin connectors. It’s a 355 watt card. It’s been a long time since I’ve bought a power supply, so I’m not sure if I’ll have to buy some extra cables too. I would just go with Seasonic and not even bother about the specs, but I’ve heard they’ve
@@ -34,5 +34,3 @@
   > AI Disclosure: I used claude to discuss how to achieve what I wanted with my server in terms of software choice, capabilities, and interactions. This includes the generation of a 29 page plan with manual snippets, examples, and explanations for functionality I did not understand. I used/am using this as a starting point to get started, learn, and build out my system Project: I’ve always had a bit 
 - Thu, 17 Dec 2026 | Level1Techs | [Looking for detailed shots of DGX VR NVL72](https://forum.level1techs.com/t/looking-for-detailed-shots-of-dgx-vr-nvl72/262198) | rack
   > I’m recreating the Vera Rubin NVL72 rack down to the smallest details for a personal 3D modeling project. Makes sense an ~$8M system doesn’t get unboxing videos, though reference photos and video are still surprisingly scarce. The official PDF and partner material have been useful so far, but I’m hunting for closer shots of the faceplates, rear MGX layout, fine details. Let me know if you’ve seen 
-- Mon, 14 Dec 2026 | Level1Techs | [SplashGUI (Apple M3+ macOS AI Inference)](https://forum.level1techs.com/t/splashgui-apple-m3-macos-ai-inference/262100) | gpu
-  > Figured I would spin up a thread and see if I can catch any other Mac users. I’ve built a SwiftUI GUI for Incoai’s Splash inference server: GitHub - cjosie/SplashGUI: SwiftUI GUI for Splash Inference Server. · GitHub I didn’t know Incoai had their own GUI app already (splash-app, available via github or homebrew with brew install --cask splash-app ), and I don’t like it’s layout, so I’ve kept work
