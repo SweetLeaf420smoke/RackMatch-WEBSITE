@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-18 05:19 UTC
+# RackMatch leads — updated 2026-12-18 14:59 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
 - Level1Techs: ok, 30 items, 11 matches
-- STH: ok, 20 items, 2 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
@@ -20,8 +20,6 @@
   > AI Disclosure: No AI was used in the creation of this post or the project. In fact, I have not yet used AI for much of anything. Although, that is something I am starting to look into. So, for a online lab notebook I have one main goal in mind. I still use a vended router solution in the form of an ASUS RT-AX89X. I am going to attempt to replace that with the case and motherboard I have on hand he
 - Tue, 15 Dec 2026 | Level1Techs | [Bah Humbug - dead desktop](https://forum.level1techs.com/t/bah-humbug-dead-desktop/262132) | gpu, psu
   > The Zen 3 desktop I built in 2020 no longer boots. No video at all (not even BIOS). Have not yet opened up the box. (In the middle of replacing my kitchen, so this can wait.) Will wait for the AI bubble to end and hardware prices to drop, before the next upgrade, so want to do something minimal. Just for grins, asked Gemini for alternatives. Interim Workstation / Local AI Rig Upgrade Plan (Reusing
-- Thu, 17 Dec 2026 | STH | [WTB 1-3 of ASRock Rack MT710-2T2O](https://forums.servethehome.com/index.php?threads/wtb-1-3-of-asrock-rack-mt710-2t2o.56990/) | rack
-  > 
 - Thu, 17 Dec 2026 | STH | [CORSAIR SF750 Modular Platinum PSU -$80 AMZN](https://forums.servethehome.com/index.php?threads/corsair-sf750-modular-platinum-psu-80-amzn.56927/) | psu
   > 
 - Thu, 17 Dec 2026 | Level1Techs | [Which 1000w PSU is the best bang for the buck?](https://forum.level1techs.com/t/which-1000w-psu-is-the-best-bang-for-the-buck/262166) | power supply, psu, watt
