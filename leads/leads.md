@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-17 20:33 UTC
+# RackMatch leads — updated 2026-12-18 05:19 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 10 matches
-- STH: ok, 20 items, 3 matches
+- Level1Techs: ok, 30 items, 11 matches
+- STH: ok, 20 items, 2 matches
 
 ## Threads (newest first)
 
@@ -20,14 +20,14 @@
   > AI Disclosure: No AI was used in the creation of this post or the project. In fact, I have not yet used AI for much of anything. Although, that is something I am starting to look into. So, for a online lab notebook I have one main goal in mind. I still use a vended router solution in the form of an ASUS RT-AX89X. I am going to attempt to replace that with the case and motherboard I have on hand he
 - Tue, 15 Dec 2026 | Level1Techs | [Bah Humbug - dead desktop](https://forum.level1techs.com/t/bah-humbug-dead-desktop/262132) | gpu, psu
   > The Zen 3 desktop I built in 2020 no longer boots. No video at all (not even BIOS). Have not yet opened up the box. (In the middle of replacing my kitchen, so this can wait.) Will wait for the AI bubble to end and hardware prices to drop, before the next upgrade, so want to do something minimal. Just for grins, asked Gemini for alternatives. Interim Workstation / Local AI Rig Upgrade Plan (Reusing
-- Thu, 17 Dec 2026 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
-  > 
 - Thu, 17 Dec 2026 | STH | [WTB 1-3 of ASRock Rack MT710-2T2O](https://forums.servethehome.com/index.php?threads/wtb-1-3-of-asrock-rack-mt710-2t2o.56990/) | rack
   > 
 - Thu, 17 Dec 2026 | STH | [CORSAIR SF750 Modular Platinum PSU -$80 AMZN](https://forums.servethehome.com/index.php?threads/corsair-sf750-modular-platinum-psu-80-amzn.56927/) | psu
   > 
 - Thu, 17 Dec 2026 | Level1Techs | [Which 1000w PSU is the best bang for the buck?](https://forum.level1techs.com/t/which-1000w-psu-is-the-best-bang-for-the-buck/262166) | power supply, psu, watt
   > Hi all, I have to upgrade my PSU because I’ll need a 1000w PSU to run my new card. It’s an AMD 7900 XTX. But it’s the Powercolor Red Devil, so it has three 8-pin connectors. It’s a 355 watt card. It’s been a long time since I’ve bought a power supply, so I’m not sure if I’ll have to buy some extra cables too. I would just go with Seasonic and not even bother about the specs, but I’ve heard they’ve
+- Thu, 17 Dec 2026 | Level1Techs | [Qwen4-35B-A3B Q4_K_M on an 8 GB RTX 3070: 49–57 tok/s in OpenCode and 60.6 tok/s with 126K input tokens](https://forum.level1techs.com/t/qwen4-35b-a3b-q4-k-m-on-an-8-gb-rtx-3070-49-57-tok-s-in-opencode-and-60-6-tok-s-with-126k-input-tokens/262211) | gpu
+  > OpenCode is my coding harness of choice right now. It sends coding tasks to a large language model (LLM), uses tools to read files, apply edits, or run tests, and feeds the results back to the model. One thing I love about OpenCode is that I can swap in almost any LLM and keep the same MCP tools, skills, and permissions for CLI commands. Here’s my config . Lately, I’ve been playing with Qwen4 loca
 - Thu, 17 Dec 2026 | Level1Techs | [Qwen4-35B → Qwen3.8-Flash-Next FP4 - Rust build 9 min → 3 min](https://forum.level1techs.com/t/qwen4-35b-qwen3-8-flash-next-fp4-rust-build-9-min-3-min/262191) | gpu
   > I Swapped my lab’s daily LLM on a single RTX PRO 6000: Qwen4-35B-A3B → NVIDIA’s Qwen3.8-Flash-Next FP4-Local Same card, same tests, back to back: Amateur radio questions (7 checks) • Qwen4-35B-A3B (Q8, llama.cpp): 5/7. It gave no answer for a 6-character grid’s lat/lon, and said 17 m and 12 m share 30 m’s 200 W limit (they don’t). • Qwen3.8-Flash-Next FP4: 7/7, including the exact centre of DN13jo
 - Thu, 17 Dec 2026 | Level1Techs | [Overloading my old gaming PC as a homelab](https://forum.level1techs.com/t/overloading-my-old-gaming-pc-as-a-homelab/262181) | gpu
