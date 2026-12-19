@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-18 20:31 UTC
+# RackMatch leads — updated 2026-12-19 05:08 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 9 matches
-- STH: ok, 20 items, 1 matches
+- Level1Techs: ok, 30 items, 10 matches
+- STH: ok, 20 items, 3 matches
 
 ## Threads (newest first)
 
@@ -26,5 +26,11 @@
   > AI Disclosure: I used claude to discuss how to achieve what I wanted with my server in terms of software choice, capabilities, and interactions. This includes the generation of a 29 page plan with manual snippets, examples, and explanations for functionality I did not understand. I used/am using this as a starting point to get started, learn, and build out my system Project: I’ve always had a bit 
 - Thu, 17 Dec 2026 | Level1Techs | [Looking for detailed shots of DGX VR NVL72](https://forum.level1techs.com/t/looking-for-detailed-shots-of-dgx-vr-nvl72/262198) | rack
   > I’m recreating the Vera Rubin NVL72 rack down to the smallest details for a personal 3D modeling project. Makes sense an ~$8M system doesn’t get unboxing videos, though reference photos and video are still surprisingly scarce. The official PDF and partner material have been useful so far, but I’m hunting for closer shots of the faceplates, rear MGX layout, fine details. Let me know if you’ve seen 
+- Sat, 19 Dec 2026 | STH | [My new favorite UPS. APC SMTL1500RM3UC](https://forums.servethehome.com/index.php?threads/my-new-favorite-ups-apc-smtl1500rm3uc.57011/) | ups
+  > 
+- Sat, 19 Dec 2026 | Level1Techs | [8x Pro 6000 or how i learned to vaporize my savings](https://forum.level1techs.com/t/8x-pro-6000-or-how-i-learned-to-vaporize-my-savings/262259) | gpu, psus
+  > I’ve had a few folks asking about the details of my multi pro 6000 GPU setup so figured i’d share more massively. Right now i’m running the full FP8 version of DeepSeek v4.1 flash 1214 (200-400tk/s) but I have no brand loyalty and have run GLM 5.3 flagship, Inkling 2 small, Amazon Ergo, and Mistral 5 422b all in the last two weeks. This started as a project to run small open weight models on a dua
 - Fri, 18 Dec 2026 | STH | [[FS][US-TN] HP t610 4GB/128GB Wi-Fi Thin Client + PSU - $65 + shipping](https://forums.servethehome.com/index.php?threads/fs-us-tn-hp-t610-4gb-128gb-wi-fi-thin-client-psu-65-shipping.57004/) | psu
+  > 
+- Fri, 18 Dec 2026 | STH | [[FS] HP t610 Thin Client Mini PCs - Tested & Working - $25 each - No HDD / No Power Supply](https://forums.servethehome.com/index.php?threads/fs-hp-t610-thin-client-mini-pcs-tested-working-25-each-no-hdd-no-power-supply.56879/) | power supply
   > 
