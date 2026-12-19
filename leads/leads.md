@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-19 19:50 UTC
+# RackMatch leads — updated 2026-12-19 23:00 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 9 matches
-- STH: ok, 20 items, 2 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
@@ -28,5 +28,3 @@
   > I’ve tried xe-serve on a single B70 and performance seems much better on Qwen4 compared to llama.cpp using Vulkan. They are looking for some testing using a 4xB70 rig Wendell. It would be great to get your take on this interesting project. github.com/SergiioB/vllm-hf-int4-g16-xpu docs/COMMUNITY-TESTING.md main # Community Hardware Testing Guide (Arc Pro B50 / B60 / B65 / B70 & Multi-GPU) All offic
 - Sat, 19 Dec 2026 | Level1Techs | [8x Pro 6000 or how i learned to vaporize my savings](https://forum.level1techs.com/t/8x-pro-6000-or-how-i-learned-to-vaporize-my-savings/262259) | gpu, psus
   > I’ve had a few folks asking about the details of my multi pro 6000 GPU setup so figured i’d share more massively. Right now i’m running the full FP8 version of DeepSeek v4.1 flash 1214 (200-400tk/s) but I have no brand loyalty and have run GLM 5.3 flagship, Inkling 2 small, Amazon Ergo, and Mistral 5 422b all in the last two weeks. This started as a project to run small open weight models on a dua
-- Fri, 18 Dec 2026 | STH | [[FS][US-TN] HP t610 4GB/128GB Wi-Fi Thin Client + PSU - $65 + shipping](https://forums.servethehome.com/index.php?threads/fs-us-tn-hp-t610-4gb-128gb-wi-fi-thin-client-psu-65-shipping.57004/) | psu
-  > 
