@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-20 20:03 UTC
+# RackMatch leads — updated 2026-12-20 23:32 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 6 matches
-- STH: ok, 20 items, 2 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
@@ -14,8 +14,6 @@
   > Turns out that Unreal Editor doesn’t natively support Windows on ARM, even though the engine can target the architecture for gaming. As such, I’ve had to dust off my Radeon RX 6400, with its meagre 4 GB of VRAM, to get my foot on the ladder. Of course, by the time I’m ready to fork out for a new GPU, Epic will probably announce native ARM support for the editor. At least I’m getting over 60 FPS on
 - Sun, 20 Dec 2026 | Level1Techs | [Devember Started in July or May - 2026 the Year of the Homelab?](https://forum.level1techs.com/t/devember-started-in-july-or-may-2026-the-year-of-the-homelab/262332) | power supply
   > It all started with problem at work and a deep dive back into software defined radios (SDR). Reviewing hallucination in frontier models driven by experienced engineers with no SDR/RF background and four interns that I was determined wouldn’t fall into that trap. Bought some SDRs. They sat. Lost the MFA into my UniFi a couple of years ago in an ill-fated iPhone upgrade. Rebuilt the UniFi network in
-- Sat, 19 Dec 2026 | STH | [My new favorite UPS. APC SMTL1500RM3UC](https://forums.servethehome.com/index.php?threads/my-new-favorite-ups-apc-smtl1500rm3uc.57011/) | ups
-  > 
 - Sat, 19 Dec 2026 | Level1Techs | [[Project] A cheap Qwen4-35B box: two $120 AMD MI25s in a Dell Precision 5820 (~200 tok/s code, 450+ tok/s Claude Code edits) with custom gfx900 HIP kernels and a 56-line AVFS kprobe](https://forum.level1techs.com/t/project-a-cheap-qwen4-35b-box-two-120-amd-mi25s-in-a-dell-precision-5820-200-tok-s-code-450-tok-s-claude-code-edits-with-custom-gfx900-hip-kernels-and-a-56-line-avfs-kprobe/262278) | gpu, psu
   > Sharing a fun surplus-enterprise-hardware rabbit hole that turned out way faster than expected. The Rig (~$600 base build) Host: Dell Precision 5820 Tower (Xeon W-2125, 64 GB ECC RDIMM, 950 W PSU + re-pinned 10-pin PDB GPU cable) GPUs: 2× AMD Instinct MI25 (16 GiB HBM2 each = 32 GiB @ 968 GB/s), flashed to Radeon Pro WX 9100, repasted across GPU die + HBM2 interposer with PTM7950 Cooling: Sealed P
 - Sat, 19 Dec 2026 | Level1Techs | [Lingyao Quad V100 All In One Ebay Listing- what the heck is this thing?](https://forum.level1techs.com/t/lingyao-quad-v100-all-in-one-ebay-listing-what-the-heck-is-this-thing/262291) | psu
