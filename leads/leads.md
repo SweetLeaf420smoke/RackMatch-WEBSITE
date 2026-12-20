@@ -1,17 +1,19 @@
-# RackMatch leads — updated 2026-12-20 14:31 UTC
+# RackMatch leads — updated 2026-12-20 20:03 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 6 matches
-- STH: ok, 20 items, 1 matches
+- STH: ok, 20 items, 2 matches
 
 ## Threads (newest first)
 
+- Sun, 20 Dec 2026 | STH | [[FS] [US-FL]: Ryzen 7900x Complete PC, 4090, DGX Spark (GX10), misc](https://forums.servethehome.com/index.php?threads/fs-us-fl-ryzen-7900x-complete-pc-4090-dgx-spark-gx10-misc.56957/) | 4090
+  > 
 - Sun, 20 Dec 2026 | Level1Techs | [Unreal Editor on Arm](https://forum.level1techs.com/t/unreal-editor-on-arm/262307) | gpu
   > Turns out that Unreal Editor doesn’t natively support Windows on ARM, even though the engine can target the architecture for gaming. As such, I’ve had to dust off my Radeon RX 6400, with its meagre 4 GB of VRAM, to get my foot on the ladder. Of course, by the time I’m ready to fork out for a new GPU, Epic will probably announce native ARM support for the editor. At least I’m getting over 60 FPS on
 - Sun, 20 Dec 2026 | Level1Techs | [Devember Started in July or May - 2026 the Year of the Homelab?](https://forum.level1techs.com/t/devember-started-in-july-or-may-2026-the-year-of-the-homelab/262332) | power supply
-  > It all started with problem at work and a deep dive back into software defined radios (SDR). Reviewing hallucination in frontier models driven by experienced engineers with no SDR/RF background and four interns that I was determined wouldn’t fall into at trap. Bought some SDRs. They sat. Lost the MFA into my UniFi a couple of years ago in an ill-fated iPhone upgrade. Rebuilt the UniFi network in J
+  > It all started with problem at work and a deep dive back into software defined radios (SDR). Reviewing hallucination in frontier models driven by experienced engineers with no SDR/RF background and four interns that I was determined wouldn’t fall into that trap. Bought some SDRs. They sat. Lost the MFA into my UniFi a couple of years ago in an ill-fated iPhone upgrade. Rebuilt the UniFi network in
 - Sat, 19 Dec 2026 | STH | [My new favorite UPS. APC SMTL1500RM3UC](https://forums.servethehome.com/index.php?threads/my-new-favorite-ups-apc-smtl1500rm3uc.57011/) | ups
   > 
 - Sat, 19 Dec 2026 | Level1Techs | [[Project] A cheap Qwen4-35B box: two $120 AMD MI25s in a Dell Precision 5820 (~200 tok/s code, 450+ tok/s Claude Code edits) with custom gfx900 HIP kernels and a 56-line AVFS kprobe](https://forum.level1techs.com/t/project-a-cheap-qwen4-35b-box-two-120-amd-mi25s-in-a-dell-precision-5820-200-tok-s-code-450-tok-s-claude-code-edits-with-custom-gfx900-hip-kernels-and-a-56-line-avfs-kprobe/262278) | gpu, psu
