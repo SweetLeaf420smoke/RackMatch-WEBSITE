@@ -1,0 +1,32 @@
+name: stats
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: src
+      - name: checkout stats branch
+        run: |
+          git clone --branch stats --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" out \
+            || (git init out && cd out && git checkout -b stats && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git")
+      - run: pip install -q google-auth requests
+      - run: cd out && python3 ../src/scripts/stats.py
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+          YM_TOKEN: ${{ secrets.YM_TOKEN }}
+      - run: |
+          cd out
+          printf '{"git":{"deploymentEnabled":false}}\n' > vercel.json
+          git config user.name "rackmatch-stats"
+          git config user.email "stats@rackmatch.net"
+          git add -A
+          git commit -m "Update stats" || echo "no changes"
+          git push origin stats
