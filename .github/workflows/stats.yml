@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "41 5 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/stats.yml", "scripts/stats.py"]
 permissions:
   contents: write
 jobs:
