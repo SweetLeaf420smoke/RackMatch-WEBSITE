@@ -1,19 +1,27 @@
-# RackMatch leads — updated 2026-12-23 11:27 UTC
+# RackMatch leads — updated 2026-12-23 18:58 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 11 matches
-- STH: ok, 20 items, 1 matches
+- Level1Techs: ok, 30 items, 13 matches
+- STH: ok, 20 items, 3 matches
 
 ## Threads (newest first)
 
 - Wed, 23 Dec 2026 | STH | [openbmc on Datto / Asrock Rack OCT-D1541D4U, D1541D4U-2T8R, D1541D4U-2O8R](https://forums.servethehome.com/index.php?threads/openbmc-on-datto-asrock-rack-oct-d1541d4u-d1541d4u-2t8r-d1541d4u-2o8r.57036/) | rack
   > 
+- Wed, 23 Dec 2026 | STH | [[W] [US-UT] 64GB VRAM GPU lot for local LLMs (up to $1,000 all-in)](https://forums.servethehome.com/index.php?threads/w-us-ut-64gb-vram-gpu-lot-for-local-llms-up-to-1-000-all-in.57041/) | gpu
+  > 
+- Wed, 23 Dec 2026 | STH | [[FS] [US-FL]  ASRock Rack W680D4U-2L2T/G5 + i7-12700 combo / Kingston KSM48E40BD8KI-32HA 32GB DDR5 ECC UDIMM RAM](https://forums.servethehome.com/index.php?threads/fs-us-fl-asrock-rack-w680d4u-2l2t-g5-i7-12700-combo-kingston-ksm48e40bd8ki-32ha-32gb-ddr5-ecc-udimm-ram.56867/) | rack
+  > 
+- Wed, 23 Dec 2026 | Level1Techs | [Proliant? Yes. How old? a lot. Useful? you bet!](https://forum.level1techs.com/t/proliant-yes-how-old-a-lot-useful-you-bet/262549) | psu
+  > AI Disclosure: my goal is to only use AI to easier research for parts, compatibility or issues that rise within the build itself. all other work is done by my hands, made out of human flesh. So after watching ‘Reject Microsoft and Google, Embrace FygoOS’, I’d thought I’d finally give it a go. I went for more research in the forums and decided to register, found the competition and motivated me eno
 - Wed, 23 Dec 2026 | Level1Techs | [PNY returned failing RTX 4090 unfixed (now 24 uncorrectable VRAM errors / 21 remapped rows), says ECC/row-remap checks are "outside standard RMA testing"](https://forum.level1techs.com/t/pny-returned-failing-rtx-4090-unfixed-now-24-uncorrectable-vram-errors-21-remapped-rows-says-ecc-row-remap-checks-are-outside-standard-rma-testing/262489) | 4090, gpu, psu
   > I’m sharing a fully documented warranty/RMA experience with PNY Technologies on an in-warranty PNY GeForce RTX 4090 24GB (`VCG409024TFXPB1`, purchased Feb 2, 2024 in a Build Redux prebuilt, under PNY’s 3-year warranty through Feb 2027). **The hardware defect (InfoROM + Windows Logs)** - Before shipping the card, NVIDIA’s `nvidia-smi -q -d ROW_REMAPPER,ECC` logged aggregate uncorrectable DRAM error
 - Wed, 23 Dec 2026 | Level1Techs | [Ideas of what to do with a 12gb 5070, 64gb ram & Ryzen 7700x?](https://forum.level1techs.com/t/ideas-of-what-to-do-with-a-12gb-5070-64gb-ram-ryzen-7700x/262502) | gpu
   > Hey yall, new guy & relatively new to linux. What are some things you’ve set an Open Model out to do with this type of hardware? ( 12gb gpu, 64gb of ram ). Other than doing some basic coding (checking projects & log files for me). I’m going to have it help send/reply to Realtor e-mails for a land-search I’m doing in a particular area, to sort out good leads that fit my criteria. I just finished se
+- Wed, 23 Dec 2026 | Level1Techs | [Biostar Z690a Valkyrie](https://forum.level1techs.com/t/biostar-z690a-valkyrie/262536) | power usage
+  > OK, so I’m getting a little tired of the monstrous idle power usage of my Threadripper 3960X. I’m currently running it with two CCDs disabled and a bunch of other power optimisations, and it’s still yanking 170W from the wall at idle (not counting the GPUs). Given power prices in the UK are going up again soon, this isn’t something I can live with. Soooo…I’m looking for an alternative that’ll stil
 - Tue, 22 Dec 2026 | Level1Techs | [The future of home AI is arriving very fast](https://forum.level1techs.com/t/the-future-of-home-ai-is-arriving-very-fast/262474) | gpu
   > Every week brings good news about local AI, and the future is approaching at an incredible speed. Just recently, on December 18, Meta released Muse Glimmer 1.5, an open 30-billion-parameter model that anyone can download for free and run locally on a Mac or PC with a single consumer GPU. The independent evaluator Artificial Analysis ranked it first among open models under 40 billion parameters. Mo
 - Tue, 22 Dec 2026 | Level1Techs | [The Ultimate RTX-5090 Guide for Local AI Workloads ( trying to build it )](https://forum.level1techs.com/t/the-ultimate-rtx-5090-guide-for-local-ai-workloads-trying-to-build-it/262476) | 5090, psu
