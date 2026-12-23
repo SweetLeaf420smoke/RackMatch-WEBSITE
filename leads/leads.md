@@ -1,15 +1,19 @@
-# RackMatch leads — updated 2026-12-22 19:17 UTC
+# RackMatch leads — updated 2026-12-23 00:28 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
-- Level1Techs: ok, 30 items, 8 matches
+- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- Level1Techs: ok, 30 items, 10 matches
 - STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
 - Tue, 22 Dec 2026 | STH | [[FS] [US-FL]: Ryzen 7900x Complete PC, 4090, PM983s, 8tb HDDs](https://forums.servethehome.com/index.php?threads/fs-us-fl-ryzen-7900x-complete-pc-4090-pm983s-8tb-hdds.56957/) | 4090
   > 
+- Tue, 22 Dec 2026 | Level1Techs | [The future of home AI is arriving very fast](https://forum.level1techs.com/t/the-future-of-home-ai-is-arriving-very-fast/262474) | gpu
+  > Every week brings good news about local AI, and the future is approaching at an incredible speed. Just recently, on December 18, Meta released Muse Glimmer 1.5, an open 30-billion-parameter model that anyone can download for free and run locally on a Mac or PC with a single consumer GPU. The independent evaluator Artificial Analysis ranked it first among open models under 40 billion parameters. Mo
+- Tue, 22 Dec 2026 | Level1Techs | [The Ultimate RTX-5090 Guide for Local AI Workloads ( trying to build it )](https://forum.level1techs.com/t/the-ultimate-rtx-5090-guide-for-local-ai-workloads-trying-to-build-it/262476) | 5090, psu
+  > This pains me to think about, let alone say out loud. I have the following “junk box” parts sitting unused in my lab: AMD 9950X3D ASUS X870E BTF MB 64 GB Vengeance DDR5 RTX-5090 ROG Astral BTF Seasonic 1600 PSU I want to build an AI marshal, a control plane that keeps the other local long-tailed cats in line ( M3, RTX-6K, RTX-5080 ( junior ) , etc ) and fully fed with jobs to do. I honestly don’t 
 - Tue, 22 Dec 2026 | Level1Techs | [RustingStrata ate my Llama (4-6x prefill, 2-3x decode speed on an RX 6800 XT)](https://forum.level1techs.com/t/rustingstrata-ate-my-llama-4-6x-prefill-2-3x-decode-speed-on-an-rx-6800-xt/262432) | gpu
   > I wouldn’t class this as ‘High-Performance Comuting’ but there isn’t a category for AI under ‘I got divorced and spent my remaining money on woman and alcohol’, so though I’d post it here in case someone finds it useful. I was using llama.cpp to run Qwen4-35B-A3B on one of my machines with a 16Gb RX 6800 XT (RDNA2), but it got slow when using 128K context, or a larger quant. There’s not a lot of c
 - Tue, 22 Dec 2026 | Level1Techs | [Offline AI assistant & many rabbit holes](https://forum.level1techs.com/t/offline-ai-assistant-many-rabbit-holes/262446) | gpu
