@@ -1,17 +1,13 @@
-# RackMatch leads — updated 2026-12-24 00:19 UTC
+# RackMatch leads — updated 2026-12-24 11:28 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
-- Level1Techs: ok, 30 items, 13 matches
-- STH: ok, 20 items, 3 matches
+- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- Level1Techs: ok, 30 items, 15 matches
+- STH: ok, 20 items, 4 matches
 
 ## Threads (newest first)
 
-- Wed, 23 Dec 2026 | STH | [[W] [US-UT] 64GB VRAM GPU lot for local LLMs (up to $1,000 all-in)](https://forums.servethehome.com/index.php?threads/w-us-ut-64gb-vram-gpu-lot-for-local-llms-up-to-1-000-all-in.57041/) | gpu
-  > 
-- Wed, 23 Dec 2026 | STH | [[FS] [US-FL]  ASRock Rack W680D4U-2L2T/G5 + i7-12700 combo / Kingston KSM48E40BD8KI-32HA 32GB DDR5 ECC UDIMM RAM](https://forums.servethehome.com/index.php?threads/fs-us-fl-asrock-rack-w680d4u-2l2t-g5-i7-12700-combo-kingston-ksm48e40bd8ki-32ha-32gb-ddr5-ecc-udimm-ram.56867/) | rack
-  > 
 - Wed, 23 Dec 2026 | STH | [Brocade ICX6610 - Do I need 2 PSUs/Fans?](https://forums.servethehome.com/index.php?threads/brocade-icx6610-do-i-need-2-psus-fans.35752/) | psus
   > 
 - Wed, 23 Dec 2026 | Level1Techs | [Proliant? Yes. How old? a lot. Useful? you bet!](https://forum.level1techs.com/t/proliant-yes-how-old-a-lot-useful-you-bet/262549) | psu
@@ -34,6 +30,16 @@
   > I built this machine to run my own work on it, including 30B-class language models locally on the 4090. Sharing the parts and what I learned, in case it saves someone an expensive mistake. Parts: WRX90E-SAGE SE, 7985WX, 4090 FE, 8 x 32 GB DDR5-5200 ECC RDIMM, 3 x 990 PRO, 2 x WD Gold 20 TB, Seasonic PRIME TX-1600, Define 7 XL, Silent Loop 3 420 mm, CyberPower CP1500PFCLCDa UPS, Windows 11 Pro. Fiv
 - Tue, 22 Dec 2026 | Level1Techs | [How do you keep a Windows install clean and stable for years without reinstalling?](https://forum.level1techs.com/t/how-do-you-keep-a-windows-install-clean-and-stable-for-years-without-reinstalling/262458) | redundant
   > I’m trying to break out of the cycle of reinstalling Windows every few years. My current system has become a mess, and I’d rather start from scratch once and keep it in good shape for the long term. I’m not talking about making drastic changes, but rather developing sensible habits and using tools that actually make a difference. How do you all handle these issues in practice? For example, do you 
+- Thu, 24 Dec 2026 | STH | [[W] [US-UT] 64GB VRAM GPU lot for local LLMs (up to $1,000 all-in)](https://forums.servethehome.com/index.php?threads/w-us-ut-64gb-vram-gpu-lot-for-local-llms-up-to-1-000-all-in.57041/) | gpu
+  > 
+- Thu, 24 Dec 2026 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
+  > 
+- Thu, 24 Dec 2026 | STH | [ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner](https://forums.servethehome.com/index.php?threads/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner.57046/) | rack
+  > 
+- Thu, 24 Dec 2026 | Level1Techs | [I started building my sovereign system](https://forum.level1techs.com/t/i-started-building-my-sovereign-system/262573) | gpu, rack
+  > AI Disclosure: I use AI as a planning, documentation, and review sounding board, but all architecture decisions, Linux/OPNsense changes, and troubleshooting are hands-on and verified by me on bare metal. Jumping in a little late, but this thread hit right in the middle of a rebuild I’m already neck-deep in. About me: Network engineer with a couple decades in IT, finally putting the same discipline
+- Thu, 24 Dec 2026 | Level1Techs | [Dual EPYC MoE offload testing: 95B-A7B was CPU-bound, DeepSeek-V4.1-Flash flipped to RAM-bandwidth-bound](https://forum.level1techs.com/t/dual-epyc-moe-offload-testing-95b-a7b-was-cpu-bound-deepseek-v4-1-flash-flipped-to-ram-bandwidth-bound/262572) | gpu
+  > People argue a lot about whether 2-channel RAM kills MoE offloading or if you really need an 8-to-16-channel server. I ran a controlled channel and core sweep on my Dual EPYC 7452 box (64C, NPS=4, 16x64GB DDR4-2933) in pure RAW decode (T=0.0, no spec decode) to see where the bottleneck actually lands. What flipped between the two models On Mistral 5 Nano 95B (6.7B active, 1x V100-16GB), RAM channe
 - Mon, 21 Dec 2026 | Level1Techs | [Recommendations for ESD-Safe hand vacuum to suck dust out of server/workstation?](https://forum.level1techs.com/t/recommendations-for-esd-safe-hand-vacuum-to-suck-dust-out-of-server-workstation/262411) | battery, outlet
   > Hello, I’m set up in a bedroom office in an apartment, so I cannot take my equipment outside to easily blow dust out of it. I would like to open up a tower server from time to time to suck accumulated dust and dirt out. The air ducts in this building haven’t been cleaned properly in about 20 years so there’s always a fine layer on everything. Any recommendations for a small battery or outlet power
 - Mon, 21 Dec 2026 | Level1Techs | [MACHINIST X99-MR9A PRO MAX V5.2 – Attempting to Run 3 GPUs](https://forum.level1techs.com/t/machinist-x99-mr9a-pro-max-v5-2-attempting-to-run-3-gpus/262404) | gpu, psu
