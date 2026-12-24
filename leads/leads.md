@@ -1,18 +1,18 @@
-# RackMatch leads — updated 2026-12-23 18:58 UTC
+# RackMatch leads — updated 2026-12-24 00:19 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
 - Level1Techs: ok, 30 items, 13 matches
 - STH: ok, 20 items, 3 matches
 
 ## Threads (newest first)
 
-- Wed, 23 Dec 2026 | STH | [openbmc on Datto / Asrock Rack OCT-D1541D4U, D1541D4U-2T8R, D1541D4U-2O8R](https://forums.servethehome.com/index.php?threads/openbmc-on-datto-asrock-rack-oct-d1541d4u-d1541d4u-2t8r-d1541d4u-2o8r.57036/) | rack
-  > 
 - Wed, 23 Dec 2026 | STH | [[W] [US-UT] 64GB VRAM GPU lot for local LLMs (up to $1,000 all-in)](https://forums.servethehome.com/index.php?threads/w-us-ut-64gb-vram-gpu-lot-for-local-llms-up-to-1-000-all-in.57041/) | gpu
   > 
 - Wed, 23 Dec 2026 | STH | [[FS] [US-FL]  ASRock Rack W680D4U-2L2T/G5 + i7-12700 combo / Kingston KSM48E40BD8KI-32HA 32GB DDR5 ECC UDIMM RAM](https://forums.servethehome.com/index.php?threads/fs-us-fl-asrock-rack-w680d4u-2l2t-g5-i7-12700-combo-kingston-ksm48e40bd8ki-32ha-32gb-ddr5-ecc-udimm-ram.56867/) | rack
+  > 
+- Wed, 23 Dec 2026 | STH | [Brocade ICX6610 - Do I need 2 PSUs/Fans?](https://forums.servethehome.com/index.php?threads/brocade-icx6610-do-i-need-2-psus-fans.35752/) | psus
   > 
 - Wed, 23 Dec 2026 | Level1Techs | [Proliant? Yes. How old? a lot. Useful? you bet!](https://forum.level1techs.com/t/proliant-yes-how-old-a-lot-useful-you-bet/262549) | psu
   > AI Disclosure: my goal is to only use AI to easier research for parts, compatibility or issues that rise within the build itself. all other work is done by my hands, made out of human flesh. So after watching ‘Reject Microsoft and Google, Embrace FygoOS’, I’d thought I’d finally give it a go. I went for more research in the forums and decided to register, found the competition and motivated me eno
