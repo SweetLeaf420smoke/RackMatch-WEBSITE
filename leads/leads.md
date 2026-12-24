@@ -1,9 +1,9 @@
-# RackMatch leads — updated 2026-12-24 11:28 UTC
+# RackMatch leads — updated 2026-12-24 18:43 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 15 matches
+- Level1Techs: ok, 30 items, 16 matches
 - STH: ok, 20 items, 4 matches
 
 ## Threads (newest first)
@@ -36,6 +36,8 @@
   > 
 - Thu, 24 Dec 2026 | STH | [ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner](https://forums.servethehome.com/index.php?threads/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner.57046/) | rack
   > 
+- Thu, 24 Dec 2026 | Level1Techs | [Xe-serve Intel Arc B70 adventures](https://forum.level1techs.com/t/xe-serve-intel-arc-b70-adventures/262590) | gpu
+  > xe-serve (v0.19.0, github.com/SergiioB/xe-serve ) is a standalone C++20 inference engine that talks directly to Intel’s Level Zero API – no oneAPI toolkit install, no SYCL runtime, no PyTorch, no llama.cpp. It’s basically about 1,200 OpenCL kernels targeting bmg_g31 i.e. the Battlemage GPU. You might recall I’ve recently been saying “the CUDA hour is late” – here’s another datapoint for you. This 
 - Thu, 24 Dec 2026 | Level1Techs | [I started building my sovereign system](https://forum.level1techs.com/t/i-started-building-my-sovereign-system/262573) | gpu, rack
   > AI Disclosure: I use AI as a planning, documentation, and review sounding board, but all architecture decisions, Linux/OPNsense changes, and troubleshooting are hands-on and verified by me on bare metal. Jumping in a little late, but this thread hit right in the middle of a rebuild I’m already neck-deep in. About me: Network engineer with a couple decades in IT, finally putting the same discipline
 - Thu, 24 Dec 2026 | Level1Techs | [Dual EPYC MoE offload testing: 95B-A7B was CPU-bound, DeepSeek-V4.1-Flash flipped to RAM-bandwidth-bound](https://forum.level1techs.com/t/dual-epyc-moe-offload-testing-95b-a7b-was-cpu-bound-deepseek-v4-1-flash-flipped-to-ram-bandwidth-bound/262572) | gpu
