@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T12:38:53.926645Z",
+ "generated": "2026-12-24T12:45:53.507237Z",
  "range": [
-  "2026-10-24",
-  "2026-12-23"
+  "2026-10-25",
+  "2026-12-24"
  ],
  "gsc": {
   "by_date": {
@@ -70,6 +70,17 @@
    },
    {
     "dims": [
+     "2026-12-23"
+    ],
+    "metrics": [
+     13.0,
+     13.0,
+     84.61538462,
+     1.07692308
+    ]
+   },
+   {
+    "dims": [
      "2026-12-02"
     ],
     "metrics": [
@@ -121,17 +132,6 @@
      9.0,
      66.66666667,
      4.88888889
-    ]
-   },
-   {
-    "dims": [
-     "2026-12-23"
-    ],
-    "metrics": [
-     9.0,
-     9.0,
-     88.88888889,
-     1.22222222
     ]
    },
    {
@@ -286,6 +286,17 @@
      5.0,
      80.0,
      2.8
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-24"
+    ],
+    "metrics": [
+     5.0,
+     5.0,
+     100.0,
+     0.0
     ]
    },
    {
@@ -505,8 +516,8 @@
      null
     ],
     "metrics": [
-     258.0,
-     13.50387597
+     267.0,
+     13.05992509
     ]
    },
    {
@@ -586,8 +597,8 @@
      "https://rackmatch.net/"
     ],
     "metrics": [
-     87.0,
-     38.7816092
+     88.0,
+     38.375
     ]
    },
    {
@@ -595,8 +606,8 @@
      "https://rackmatch.net/nvidia-gb200-nvl72-power"
     ],
     "metrics": [
-     18.0,
-     0.61111111
+     19.0,
+     0.57894737
     ]
    },
    {
@@ -604,8 +615,8 @@
      "https://rackmatch.net/c13-vs-c19"
     ],
     "metrics": [
-     14.0,
-     1.85714286
+     15.0,
+     1.73333333
     ]
    },
    {
@@ -718,6 +729,15 @@
    },
    {
     "dims": [
+     "https://rackmatch.net/c13-to-c20-power-cord"
+    ],
+    "metrics": [
+     3.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "https://rackmatch.net/dell-poweredge-r640-power-cord"
     ],
     "metrics": [
@@ -737,6 +757,15 @@
    {
     "dims": [
      "https://rackmatch.net/homelab-power-cost-calculator"
+    ],
+    "metrics": [
+     3.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
+     "https://rackmatch.net/hpe-proliant-dl380-gen10-power-cord"
     ],
     "metrics": [
      3.0,
@@ -772,6 +801,24 @@
    },
    {
     "dims": [
+     "https://rackmatch.net/what-power-cord-does-my-server-need"
+    ],
+    "metrics": [
+     3.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
+     "https://rackmatch.net/?ref=uneed.best"
+    ],
+    "metrics": [
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "https://rackmatch.net/c13-c14-server-power-cord/"
     ],
     "metrics": [
@@ -781,7 +828,7 @@
    },
    {
     "dims": [
-     "https://rackmatch.net/c13-to-c20-power-cord"
+     "https://rackmatch.net/c13-pdu-c19-server"
     ],
     "metrics": [
      2.0,
@@ -826,15 +873,6 @@
    },
    {
     "dims": [
-     "https://rackmatch.net/hpe-proliant-dl380-gen10-power-cord"
-    ],
-    "metrics": [
-     2.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
      "https://rackmatch.net/nvidia-dgx-h200-power-cord/"
     ],
     "metrics": [
@@ -854,15 +892,6 @@
    {
     "dims": [
      "https://rackmatch.net/server-to-pdu-power-cord"
-    ],
-    "metrics": [
-     2.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
-     "https://rackmatch.net/what-power-cord-does-my-server-need"
     ],
     "metrics": [
      2.0,
@@ -898,16 +927,7 @@
    },
    {
     "dims": [
-     "https://rackmatch.net/?ref=uneed.best"
-    ],
-    "metrics": [
-     1.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
-     "https://rackmatch.net/c13-pdu-c19-server"
+     "https://rackmatch.net/c13-c14-server-power-cord"
     ],
     "metrics": [
      1.0,
@@ -1065,7 +1085,7 @@
      "United States"
     ],
     "metrics": [
-     71.0
+     72.0
     ]
    },
    {
@@ -1073,7 +1093,7 @@
      "Singapore"
     ],
     "metrics": [
-     40.0
+     44.0
     ]
    },
    {
@@ -1081,7 +1101,7 @@
      "Germany"
     ],
     "metrics": [
-     33.0
+     34.0
     ]
    },
    {
@@ -1097,7 +1117,7 @@
      "China"
     ],
     "metrics": [
-     14.0
+     15.0
     ]
    },
    {
@@ -1166,6 +1186,14 @@
    },
    {
     "dims": [
+     "Malaysia"
+    ],
+    "metrics": [
+     3.0
+    ]
+   },
+   {
+    "dims": [
      "Russia"
     ],
     "metrics": [
@@ -1182,7 +1210,7 @@
    },
    {
     "dims": [
-     "Ireland"
+     "Indonesia"
     ],
     "metrics": [
      2.0
@@ -1190,7 +1218,7 @@
    },
    {
     "dims": [
-     "Malaysia"
+     "Ireland"
     ],
     "metrics": [
      2.0
@@ -1287,14 +1315,6 @@
    {
     "dims": [
      "India"
-    ],
-    "metrics": [
-     1.0
-    ]
-   },
-   {
-    "dims": [
-     "Indonesia"
     ],
     "metrics": [
      1.0
@@ -1559,6 +1579,15 @@
    },
    {
     "dims": [
+     "2026-12-23"
+    ],
+    "metrics": [
+     4.0,
+     2.75
+    ]
+   },
+   {
+    "dims": [
      "2026-11-09"
     ],
     "metrics": [
@@ -1627,15 +1656,6 @@
     "metrics": [
      3.0,
      13.33333333
-    ]
-   },
-   {
-    "dims": [
-     "2026-12-23"
-    ],
-    "metrics": [
-     3.0,
-     3.66666667
     ]
    },
    {
@@ -1758,6 +1778,15 @@
    {
     "dims": [
      "2026-12-19"
+    ],
+    "metrics": [
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-24"
     ],
     "metrics": [
      1.0,
