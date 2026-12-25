@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-25 15:42 UTC
+# RackMatch leads — updated 2026-12-25 21:18 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 13 matches
-- STH: ok, 20 items, 1 matches
+- Level1Techs: ok, 30 items, 12 matches
+- STH: ok, 20 items, 0 matches
 
 ## Threads (newest first)
 
@@ -18,12 +18,8 @@
   > OK, so I’m getting a little tired of the monstrous idle power usage of my Threadripper 3960X. I’m currently running it with two CCDs disabled and a bunch of other power optimisations, and it’s still yanking 170W from the wall at idle (not counting the GPUs). Given power prices in the UK are going up again soon, this isn’t something I can live with. Soooo…I’m looking for an alternative that’ll stil
 - Tue, 22 Dec 2026 | Level1Techs | [The Ultimate RTX-5090 Guide for Local AI Workloads ( trying to build it )](https://forum.level1techs.com/t/the-ultimate-rtx-5090-guide-for-local-ai-workloads-trying-to-build-it/262476) | 5090, psu
   > This pains me to think about, let alone say out loud. I have the following “junk box” parts sitting unused in my lab: AMD 9950X3D ASUS X870E BTF MB 64 GB Vengeance DDR5 RTX-5090 ROG Astral BTF Seasonic 1600 PSU Edit I dug a bit deeper in the Home Depot Tote 1x HighPoint SSD7505 expansion card 4x 990 Pros ( well used ) 2x 9100 Pros ( 1 with a heat sink that is a real PITA ) 2x Melonox Cards ( never
-- Tue, 22 Dec 2026 | Level1Techs | [RustingStrata ate my Llama (4-6x prefill, 2-3x decode speed on an RX 6800 XT)](https://forum.level1techs.com/t/rustingstrata-ate-my-llama-4-6x-prefill-2-3x-decode-speed-on-an-rx-6800-xt/262432) | gpu
-  > I wouldn’t class this as ‘High-Performance Comuting’ but there isn’t a category for AI under ‘I got divorced and spent my remaining money on woman and alcohol’, so though I’d post it here in case someone finds it useful. I was using llama.cpp to run Qwen4-35B-A3B on one of my machines with a 16Gb RX 6800 XT (RDNA2), but it got slow when using 128K context, or a larger quant. There’s not a lot of c
 - Tue, 22 Dec 2026 | Level1Techs | [How do you keep a Windows install clean and stable for years without reinstalling?](https://forum.level1techs.com/t/how-do-you-keep-a-windows-install-clean-and-stable-for-years-without-reinstalling/262458) | redundant
   > I’m trying to break out of the cycle of reinstalling Windows every few years. My current system has become a mess, and I’d rather start from scratch once and keep it in good shape for the long term. I’m not talking about making drastic changes, but rather developing sensible habits and using tools that actually make a difference. How do you all handle these issues in practice? For example, do you 
-- Thu, 24 Dec 2026 | STH | [ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner](https://forums.servethehome.com/index.php?threads/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner.57046/) | rack
-  > 
 - Thu, 24 Dec 2026 | Level1Techs | [Xe-serve Intel Arc B70 adventures](https://forum.level1techs.com/t/xe-serve-intel-arc-b70-adventures/262590) | gpu
   > xe-serve (v0.19.0, github.com/SergiioB/xe-serve ) is a standalone C++20 inference engine that talks directly to Intel’s Level Zero API – no oneAPI toolkit install, no SYCL runtime, no PyTorch, no llama.cpp. It’s basically about 1,200 OpenCL kernels targeting bmg_g31 i.e. the Battlemage GPU. You might recall I’ve recently been saying “the CUDA hour is late” – here’s another datapoint for you. This 
 - Thu, 24 Dec 2026 | Level1Techs | [I started building my sovereign system](https://forum.level1techs.com/t/i-started-building-my-sovereign-system/262573) | gpu, rack
