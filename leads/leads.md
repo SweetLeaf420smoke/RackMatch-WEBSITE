@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-25 00:13 UTC
+# RackMatch leads — updated 2026-12-25 06:00 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 16 matches
-- STH: ok, 20 items, 3 matches
+- Level1Techs: ok, 30 items, 15 matches
+- STH: ok, 20 items, 2 matches
 
 ## Threads (newest first)
 
@@ -16,20 +16,14 @@
   > Hey yall, new guy & relatively new to linux. What are some things you’ve set an Open Model out to do with this type of hardware? ( 12gb gpu, 64gb of ram ). Other than doing some basic coding (checking projects & log files for me). I’m going to have it help send/reply to Realtor e-mails for a land-search I’m doing in a particular area, to sort out good leads that fit my criteria. I just finished se
 - Wed, 23 Dec 2026 | Level1Techs | [Biostar Z690a Valkyrie](https://forum.level1techs.com/t/biostar-z690a-valkyrie/262536) | power usage
   > OK, so I’m getting a little tired of the monstrous idle power usage of my Threadripper 3960X. I’m currently running it with two CCDs disabled and a bunch of other power optimisations, and it’s still yanking 170W from the wall at idle (not counting the GPUs). Given power prices in the UK are going up again soon, this isn’t something I can live with. Soooo…I’m looking for an alternative that’ll stil
-- Tue, 22 Dec 2026 | Level1Techs | [The future of home AI is arriving very fast](https://forum.level1techs.com/t/the-future-of-home-ai-is-arriving-very-fast/262474) | gpu
-  > Every week brings good news about local AI, and the future is approaching at an incredible speed. Just recently, on December 18, Meta released Muse Glimmer 1.5, an open 30-billion-parameter model that anyone can download for free and run locally on a Mac or PC with a single consumer GPU. The independent evaluator Artificial Analysis ranked it first among open models under 40 billion parameters. Mo
 - Tue, 22 Dec 2026 | Level1Techs | [The Ultimate RTX-5090 Guide for Local AI Workloads ( trying to build it )](https://forum.level1techs.com/t/the-ultimate-rtx-5090-guide-for-local-ai-workloads-trying-to-build-it/262476) | 5090, psu
   > This pains me to think about, let alone say out loud. I have the following “junk box” parts sitting unused in my lab: AMD 9950X3D ASUS X870E BTF MB 64 GB Vengeance DDR5 RTX-5090 ROG Astral BTF Seasonic 1600 PSU Edit I dug a bit deeper in the Home Depot Tote 1x HighPoint SSD7505 expansion card 4x 990 Pros ( well used ) 2x 9100 Pros ( 1 with a heat sink that is a real PITA ) 2x Melonox Cards ( never
 - Tue, 22 Dec 2026 | Level1Techs | [RustingStrata ate my Llama (4-6x prefill, 2-3x decode speed on an RX 6800 XT)](https://forum.level1techs.com/t/rustingstrata-ate-my-llama-4-6x-prefill-2-3x-decode-speed-on-an-rx-6800-xt/262432) | gpu
   > I wouldn’t class this as ‘High-Performance Comuting’ but there isn’t a category for AI under ‘I got divorced and spent my remaining money on woman and alcohol’, so though I’d post it here in case someone finds it useful. I was using llama.cpp to run Qwen4-35B-A3B on one of my machines with a 16Gb RX 6800 XT (RDNA2), but it got slow when using 128K context, or a larger quant. There’s not a lot of c
-- Tue, 22 Dec 2026 | Level1Techs | [Offline AI assistant & many rabbit holes](https://forum.level1techs.com/t/offline-ai-assistant-many-rabbit-holes/262446) | gpu
-  > AI Disclosure: Using AI extensively, having a capable AI assistant was a large part of my goal, so learning about how they work & how to use them is part of the journey. Wall of text incoming: This started out as just playing around with AI & seeing what it was capable of on a basic gaming computer. Start point was 5600x with a 6900XT GPU, which I quickly outgrew. I’m sure there are prebuilt optio
 - Tue, 22 Dec 2026 | Level1Techs | [My Threadripper PRO 7985WX + 4090 workstation: the parts and the five rules I would not break again](https://forum.level1techs.com/t/my-threadripper-pro-7985wx-4090-workstation-the-parts-and-the-five-rules-i-would-not-break-again/262420) | 4090, psu, ups
   > I built this machine to run my own work on it, including 30B-class language models locally on the 4090. Sharing the parts and what I learned, in case it saves someone an expensive mistake. Parts: WRX90E-SAGE SE, 7985WX, 4090 FE, 8 x 32 GB DDR5-5200 ECC RDIMM, 3 x 990 PRO, 2 x WD Gold 20 TB, Seasonic PRIME TX-1600, Define 7 XL, Silent Loop 3 420 mm, CyberPower CP1500PFCLCDa UPS, Windows 11 Pro. Fiv
 - Tue, 22 Dec 2026 | Level1Techs | [How do you keep a Windows install clean and stable for years without reinstalling?](https://forum.level1techs.com/t/how-do-you-keep-a-windows-install-clean-and-stable-for-years-without-reinstalling/262458) | redundant
   > I’m trying to break out of the cycle of reinstalling Windows every few years. My current system has become a mess, and I’d rather start from scratch once and keep it in good shape for the long term. I’m not talking about making drastic changes, but rather developing sensible habits and using tools that actually make a difference. How do you all handle these issues in practice? For example, do you 
-- Thu, 24 Dec 2026 | STH | [[W] [US-UT] 64GB VRAM GPU lot for local LLMs (up to $1,000 all-in)](https://forums.servethehome.com/index.php?threads/w-us-ut-64gb-vram-gpu-lot-for-local-llms-up-to-1-000-all-in.57041/) | gpu
-  > 
 - Thu, 24 Dec 2026 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
   > 
 - Thu, 24 Dec 2026 | STH | [ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner](https://forums.servethehome.com/index.php?threads/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner.57046/) | rack
@@ -42,7 +36,9 @@
   > People argue a lot about whether 2-channel RAM kills MoE offloading or if you really need an 8-to-16-channel server. I ran a controlled channel and core sweep on my Dual EPYC 7452 box (64C, NPS=4, 16x64GB DDR4-2933) in pure RAW decode (T=0.0, no spec decode) to see where the bottleneck actually lands. What flipped between the two models On Mistral 5 Nano 95B (6.7B active, 1x V100-16GB), RAM channe
 - Mon, 21 Dec 2026 | Level1Techs | [Recommendations for ESD-Safe hand vacuum to suck dust out of server/workstation?](https://forum.level1techs.com/t/recommendations-for-esd-safe-hand-vacuum-to-suck-dust-out-of-server-workstation/262411) | battery, outlet
   > Hello, I’m set up in a bedroom office in an apartment, so I cannot take my equipment outside to easily blow dust out of it. I would like to open up a tower server from time to time to suck accumulated dust and dirt out. The air ducts in this building haven’t been cleaned properly in about 20 years so there’s always a fine layer on everything. Any recommendations for a small battery or outlet power
-- Mon, 21 Dec 2026 | Level1Techs | [MACHINIST X99-MR9A PRO MAX V5.2 – Attempting to Run 3 GPUs](https://forum.level1techs.com/t/machinist-x99-mr9a-pro-max-v5-2-attempting-to-run-3-gpus/262404) | gpu, psu
-  > have an interest in running multiple GPUs on this motherboard for local AI inference. However, I have not been able to get all three GPUs working simultaneously, despite the motherboard having three physical PCIe x16 slots. For some strange reason, I can get two GPUs to work, but not all three. My current system: Motherboard: MACHINIST X99-MR9A PRO MAX V5.2 BIOS: AMI 5.11 (September 8, 2025) CPU: 
 - Mon, 21 Dec 2026 | Level1Techs | [Asrock TRX50 MCIO port to miniSAS HD port (SFF-8643)](https://forum.level1techs.com/t/asrock-trx50-mcio-port-to-minisas-hd-port-sff-8643/262414) | rack
   > I have installed this, an IcyDock ToughArmor MB833M2K-B: global.icydock.com MB833M2K-B_M.2 NVMe SSD PCIe 4.0 Mobile Rack Enclosure for External 3.5"... Introducing ToughArmor MB833M2K-B, the world’s first ruggedized M.2 PCIe NVMe SSD tool-less removable rack. using a 50cm MCIO to SFF-8643 cable. However I only get the power light on the enclosure, in the UEFI (do we still say BIOS?) the MCIO shows
+- Fri, 25 Dec 2026 | Level1Techs | [Skynet or something - my pooled LLM lab](https://forum.level1techs.com/t/skynet-or-something-my-pooled-llm-lab/262623) | rack
+  > Hey all, just wanted to share (and get feedback on) a project I decided to dive into during my time off from doing IT for someone else. I’m a systems administrator by trade and have done this professionally for the last few years since finishing school. AI took over, and I felt like going into the new year I should probably get more involved with the greater ecosystem than my limited usage of prof
+- Fri, 25 Dec 2026 | Level1Techs | [100+ cores later.. the disaster following after midnight purchasing decisions. Help.](https://forum.level1techs.com/t/100-cores-later-the-disaster-following-after-midnight-purchasing-decisions-help/262604) | rack
+  > Hello Everyone. Intro ( no need to read it ) I’ve been renting servers for more than 15 years. Sometime, these servers host webapps. Some-other-times, these servers host multiple websites for my clients ( webhosting ). And in some other cases, I just need to experiment with a server/machine that’s not mine here at home ( apps that my PC can’t handle, performance testing, staging, security, proof o
