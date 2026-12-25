@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T12:45:53.507237Z",
+ "generated": "2026-12-25T12:34:26.610284Z",
  "range": [
-  "2026-10-25",
-  "2026-12-24"
+  "2026-10-26",
+  "2026-12-25"
  ],
  "gsc": {
   "by_date": {
@@ -422,6 +422,17 @@
    },
    {
     "dims": [
+     "2026-12-25"
+    ],
+    "metrics": [
+     3.0,
+     3.0,
+     100.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "2026-11-06"
     ],
     "metrics": [
@@ -516,8 +527,8 @@
      null
     ],
     "metrics": [
-     267.0,
-     13.05992509
+     270.0,
+     12.91481481
     ]
    },
    {
@@ -615,8 +626,8 @@
      "https://rackmatch.net/c13-vs-c19"
     ],
     "metrics": [
-     15.0,
-     1.73333333
+     16.0,
+     1.625
     ]
    },
    {
@@ -729,6 +740,15 @@
    },
    {
     "dims": [
+     "https://rackmatch.net/c13-pdu-c19-server"
+    ],
+    "metrics": [
+     3.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "https://rackmatch.net/c13-to-c20-power-cord"
     ],
     "metrics": [
@@ -792,6 +812,15 @@
    },
    {
     "dims": [
+     "https://rackmatch.net/server-to-pdu-power-cord"
+    ],
+    "metrics": [
+     3.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "https://rackmatch.net/suggest/"
     ],
     "metrics": [
@@ -824,15 +853,6 @@
     "metrics": [
      2.0,
      14.5
-    ]
-   },
-   {
-    "dims": [
-     "https://rackmatch.net/c13-pdu-c19-server"
-    ],
-    "metrics": [
-     2.0,
-     0.0
     ]
    },
    {
@@ -883,15 +903,6 @@
    {
     "dims": [
      "https://rackmatch.net/pdu-power-cord-compatibility"
-    ],
-    "metrics": [
-     2.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
-     "https://rackmatch.net/server-to-pdu-power-cord"
     ],
     "metrics": [
      2.0,
@@ -1093,7 +1104,7 @@
      "Singapore"
     ],
     "metrics": [
-     44.0
+     46.0
     ]
    },
    {
@@ -1101,7 +1112,7 @@
      "Germany"
     ],
     "metrics": [
-     34.0
+     35.0
     ]
    },
    {
@@ -1787,6 +1798,15 @@
    {
     "dims": [
      "2026-12-24"
+    ],
+    "metrics": [
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-25"
     ],
     "metrics": [
      1.0,
