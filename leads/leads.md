@@ -1,15 +1,13 @@
-# RackMatch leads — updated 2026-12-24 18:43 UTC
+# RackMatch leads — updated 2026-12-25 00:13 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 16 matches
-- STH: ok, 20 items, 4 matches
+- STH: ok, 20 items, 3 matches
 
 ## Threads (newest first)
 
-- Wed, 23 Dec 2026 | STH | [Brocade ICX6610 - Do I need 2 PSUs/Fans?](https://forums.servethehome.com/index.php?threads/brocade-icx6610-do-i-need-2-psus-fans.35752/) | psus
-  > 
 - Wed, 23 Dec 2026 | Level1Techs | [Proliant? Yes. How old? a lot. Useful? you bet!](https://forum.level1techs.com/t/proliant-yes-how-old-a-lot-useful-you-bet/262549) | psu
   > AI Disclosure: my goal is to only use AI to easier research for parts, compatibility or issues that rise within the build itself. all other work is done by my hands, made out of human flesh. So after watching ‘Reject Microsoft and Google, Embrace FygoOS’, I’d thought I’d finally give it a go. I went for more research in the forums and decided to register, found the competition and motivated me eno
 - Wed, 23 Dec 2026 | Level1Techs | [PNY returned failing RTX 4090 unfixed (now 24 uncorrectable VRAM errors / 21 remapped rows), says ECC/row-remap checks are "outside standard RMA testing"](https://forum.level1techs.com/t/pny-returned-failing-rtx-4090-unfixed-now-24-uncorrectable-vram-errors-21-remapped-rows-says-ecc-row-remap-checks-are-outside-standard-rma-testing/262489) | 4090, gpu, psu
