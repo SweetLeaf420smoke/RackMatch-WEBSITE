@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T12:34:26.610284Z",
+ "generated": "2026-12-26T11:55:01.705768Z",
  "range": [
-  "2026-10-26",
-  "2026-12-25"
+  "2026-10-27",
+  "2026-12-26"
  ],
  "gsc": {
   "by_date": {
@@ -235,6 +235,17 @@
    },
    {
     "dims": [
+     "2026-12-26"
+    ],
+    "metrics": [
+     6.0,
+     6.0,
+     100.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "2026-11-09"
     ],
     "metrics": [
@@ -297,6 +308,17 @@
      5.0,
      100.0,
      0.0
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-25"
+    ],
+    "metrics": [
+     5.0,
+     5.0,
+     80.0,
+     2.8
     ]
    },
    {
@@ -422,17 +444,6 @@
    },
    {
     "dims": [
-     "2026-12-25"
-    ],
-    "metrics": [
-     3.0,
-     3.0,
-     100.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
      "2026-11-06"
     ],
     "metrics": [
@@ -527,8 +538,8 @@
      null
     ],
     "metrics": [
-     270.0,
-     12.91481481
+     278.0,
+     12.59352518
     ]
    },
    {
@@ -617,8 +628,8 @@
      "https://rackmatch.net/nvidia-gb200-nvl72-power"
     ],
     "metrics": [
-     19.0,
-     0.57894737
+     20.0,
+     0.55
     ]
    },
    {
@@ -635,13 +646,22 @@
      "https://rackmatch.net/power-connector-guide"
     ],
     "metrics": [
-     14.0,
-     1.85714286
+     15.0,
+     1.73333333
     ]
    },
    {
     "dims": [
      "https://rackmatch.net/c13-vs-c14"
+    ],
+    "metrics": [
+     11.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
+     "https://rackmatch.net/how-many-servers-per-pdu"
     ],
     "metrics": [
      10.0,
@@ -651,15 +671,6 @@
    {
     "dims": [
      "https://rackmatch.net/dell-poweredge-xe9680-power-cord"
-    ],
-    "metrics": [
-     9.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
-     "https://rackmatch.net/how-many-servers-per-pdu"
     ],
     "metrics": [
      9.0,
@@ -680,7 +691,7 @@
      "https://rackmatch.net/nvidia-dgx-b300-power-cord"
     ],
     "metrics": [
-     6.0,
+     7.0,
      0.0
     ]
    },
@@ -731,11 +742,29 @@
    },
    {
     "dims": [
+     "https://rackmatch.net/c13-to-c20-power-cord"
+    ],
+    "metrics": [
+     4.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "https://rackmatch.net/power-connector-guide/"
     ],
     "metrics": [
      4.0,
      3.5
+    ]
+   },
+   {
+    "dims": [
+     "https://rackmatch.net/server-to-pdu-power-cord"
+    ],
+    "metrics": [
+     4.0,
+     0.0
     ]
    },
    {
@@ -749,11 +778,11 @@
    },
    {
     "dims": [
-     "https://rackmatch.net/c13-to-c20-power-cord"
+     "https://rackmatch.net/c19-vs-c20/"
     ],
     "metrics": [
      3.0,
-     0.0
+     4.66666667
     ]
    },
    {
@@ -812,15 +841,6 @@
    },
    {
     "dims": [
-     "https://rackmatch.net/server-to-pdu-power-cord"
-    ],
-    "metrics": [
-     3.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
      "https://rackmatch.net/suggest/"
     ],
     "metrics": [
@@ -867,15 +887,6 @@
    {
     "dims": [
      "https://rackmatch.net/c19-to-c20-compatibility/"
-    ],
-    "metrics": [
-     2.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
-     "https://rackmatch.net/c19-vs-c20/"
     ],
     "metrics": [
      2.0,
@@ -1096,7 +1107,7 @@
      "United States"
     ],
     "metrics": [
-     72.0
+     75.0
     ]
    },
    {
@@ -1112,7 +1123,7 @@
      "Germany"
     ],
     "metrics": [
-     35.0
+     37.0
     ]
    },
    {
@@ -1285,6 +1296,14 @@
    },
    {
     "dims": [
+     "Argentina"
+    ],
+    "metrics": [
+     1.0
+    ]
+   },
+   {
+    "dims": [
      "Belarus"
     ],
     "metrics": [
@@ -1294,6 +1313,14 @@
    {
     "dims": [
      "Cambodia"
+    ],
+    "metrics": [
+     1.0
+    ]
+   },
+   {
+    "dims": [
+     "Chile"
     ],
     "metrics": [
      1.0
@@ -1366,6 +1393,14 @@
    {
     "dims": [
      "Moldova"
+    ],
+    "metrics": [
+     1.0
+    ]
+   },
+   {
+    "dims": [
+     "Morocco"
     ],
     "metrics": [
      1.0
@@ -1716,6 +1751,24 @@
    },
    {
     "dims": [
+     "2026-12-25"
+    ],
+    "metrics": [
+     2.0,
+     7.0
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-26"
+    ],
+    "metrics": [
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "2026-11-02"
     ],
     "metrics": [
@@ -1798,15 +1851,6 @@
    {
     "dims": [
      "2026-12-24"
-    ],
-    "metrics": [
-     1.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
-     "2026-12-25"
     ],
     "metrics": [
      1.0,
