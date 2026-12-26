@@ -1,9 +1,9 @@
-# RackMatch leads — updated 2026-12-25 21:18 UTC
+# RackMatch leads — updated 2026-12-26 05:50 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 12 matches
+- Level1Techs: ok, 30 items, 11 matches
 - STH: ok, 20 items, 0 matches
 
 ## Threads (newest first)
@@ -16,10 +16,6 @@
   > Hey yall, new guy & relatively new to linux. What are some things you’ve set an Open Model out to do with this type of hardware? ( 12gb gpu, 64gb of ram ). Other than doing some basic coding (checking projects & log files for me). I’m going to have it help send/reply to Realtor e-mails for a land-search I’m doing in a particular area, to sort out good leads that fit my criteria. I just finished se
 - Wed, 23 Dec 2026 | Level1Techs | [Biostar Z690a Valkyrie](https://forum.level1techs.com/t/biostar-z690a-valkyrie/262536) | power usage
   > OK, so I’m getting a little tired of the monstrous idle power usage of my Threadripper 3960X. I’m currently running it with two CCDs disabled and a bunch of other power optimisations, and it’s still yanking 170W from the wall at idle (not counting the GPUs). Given power prices in the UK are going up again soon, this isn’t something I can live with. Soooo…I’m looking for an alternative that’ll stil
-- Tue, 22 Dec 2026 | Level1Techs | [The Ultimate RTX-5090 Guide for Local AI Workloads ( trying to build it )](https://forum.level1techs.com/t/the-ultimate-rtx-5090-guide-for-local-ai-workloads-trying-to-build-it/262476) | 5090, psu
-  > This pains me to think about, let alone say out loud. I have the following “junk box” parts sitting unused in my lab: AMD 9950X3D ASUS X870E BTF MB 64 GB Vengeance DDR5 RTX-5090 ROG Astral BTF Seasonic 1600 PSU Edit I dug a bit deeper in the Home Depot Tote 1x HighPoint SSD7505 expansion card 4x 990 Pros ( well used ) 2x 9100 Pros ( 1 with a heat sink that is a real PITA ) 2x Melonox Cards ( never
-- Tue, 22 Dec 2026 | Level1Techs | [How do you keep a Windows install clean and stable for years without reinstalling?](https://forum.level1techs.com/t/how-do-you-keep-a-windows-install-clean-and-stable-for-years-without-reinstalling/262458) | redundant
-  > I’m trying to break out of the cycle of reinstalling Windows every few years. My current system has become a mess, and I’d rather start from scratch once and keep it in good shape for the long term. I’m not talking about making drastic changes, but rather developing sensible habits and using tools that actually make a difference. How do you all handle these issues in practice? For example, do you 
 - Thu, 24 Dec 2026 | Level1Techs | [Xe-serve Intel Arc B70 adventures](https://forum.level1techs.com/t/xe-serve-intel-arc-b70-adventures/262590) | gpu
   > xe-serve (v0.19.0, github.com/SergiioB/xe-serve ) is a standalone C++20 inference engine that talks directly to Intel’s Level Zero API – no oneAPI toolkit install, no SYCL runtime, no PyTorch, no llama.cpp. It’s basically about 1,200 OpenCL kernels targeting bmg_g31 i.e. the Battlemage GPU. You might recall I’ve recently been saying “the CUDA hour is late” – here’s another datapoint for you. This 
 - Thu, 24 Dec 2026 | Level1Techs | [I started building my sovereign system](https://forum.level1techs.com/t/i-started-building-my-sovereign-system/262573) | gpu, rack
@@ -30,5 +26,7 @@
   > Hey all, just wanted to share (and get feedback on) a project I decided to dive into during my time off from doing IT for someone else. I’m a systems administrator by trade and have done this professionally for the last few years since finishing school. AI took over, and I felt like going into the new year I should probably get more involved with the greater ecosystem than my limited usage of prof
 - Fri, 25 Dec 2026 | Level1Techs | [Native Kali Linux on a $87 Walmart tablet](https://forum.level1techs.com/t/native-kali-linux-on-a-87-walmart-tablet/262632) | gpu
   > Merry Christmas Level1! I picked up an onn 7" android tablet last week… I unlocked the bootloader, kept the stock android kernel/drivers and replaced android userspace with Kali ARM64 running xfce. Hardware Model: onn 7" core 2026 SoC: MediaTek MT8786V/N GPU: Mali-G52 I spent the better part of last week messing with hardware acceleration, touch support, WiFi, audio, and power management. All I wa
+- Fri, 25 Dec 2026 | Level1Techs | [I beat GTA VI on a Tesla P100 16GB](https://forum.level1techs.com/t/i-beat-gta-vi-on-a-tesla-p100-16gb/262671) | gpu
+  > Hey everyone! On December 26, 2026, I finally completed the main storyline of GTA VI on my NVIDIA Tesla P100 16GB using an unofficial PC port. I spent most of the first two chapters tweaking and optimizing the port. It took me about ten attempts to complete the first mission at 7–12 FPS. Performance gradually improved, and by Chapter 3, the game had become quite playable. I managed to complete Cha
 - Fri, 25 Dec 2026 | Level1Techs | [100+ cores later.. the disaster following after midnight purchasing decisions. Help.](https://forum.level1techs.com/t/100-cores-later-the-disaster-following-after-midnight-purchasing-decisions-help/262604) | rack
   > Hello Everyone. Intro ( no need to read it ) I’ve been renting servers for more than 15 years. Sometime, these servers host webapps. Some-other-times, these servers host multiple websites for my clients ( webhosting ). And in some other cases, I just need to experiment with a server/machine that’s not mine here at home ( apps that my PC can’t handle, performance testing, staging, security, proof o
