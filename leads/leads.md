@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2026-12-26 14:54 UTC
+# RackMatch leads — updated 2026-12-26 20:07 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 11 matches
-- STH: ok, 20 items, 0 matches
+- STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
@@ -22,6 +22,8 @@
   > AI Disclosure: I use AI as a planning, documentation, and review sounding board, but all architecture decisions, Linux/OPNsense changes, and troubleshooting are hands-on and verified by me on bare metal. Jumping in a little late, but this thread hit right in the middle of a rebuild I’m already neck-deep in. About me: Network engineer with a couple decades in IT, finally putting the same discipline
 - Thu, 24 Dec 2026 | Level1Techs | [Dual EPYC MoE offload testing: 95B-A7B was CPU-bound, DeepSeek-V4.1-Flash flipped to RAM-bandwidth-bound](https://forum.level1techs.com/t/dual-epyc-moe-offload-testing-95b-a7b-was-cpu-bound-deepseek-v4-1-flash-flipped-to-ram-bandwidth-bound/262572) | gpu
   > People argue a lot about whether 2-channel RAM kills MoE offloading or if you really need an 8-to-16-channel server. I ran a controlled channel and core sweep on my Dual EPYC 7452 box (64C, NPS=4, 16x64GB DDR4-2933) in pure RAW decode (T=0.0, no spec decode) to see where the bottleneck actually lands. What flipped between the two models On Mistral 5 Nano 95B (6.7B active, 1x V100-16GB), RAM channe
+- Sat, 26 Dec 2026 | STH | [12TB SAS Drives + 3090 FE](https://forums.servethehome.com/index.php?threads/12tb-sas-drives-3090-fe.57059/) | 3090
+  > 
 - Fri, 25 Dec 2026 | Level1Techs | [Skynet or something - my pooled LLM lab](https://forum.level1techs.com/t/skynet-or-something-my-pooled-llm-lab/262623) | rack
   > Hey all, just wanted to share (and get feedback on) a project I decided to dive into during my time off from doing IT for someone else. I’m a systems administrator by trade and have done this professionally for the last few years since finishing school. AI took over, and I felt like going into the new year I should probably get more involved with the greater ecosystem than my limited usage of prof
 - Fri, 25 Dec 2026 | Level1Techs | [Native Kali Linux on a $87 Walmart tablet](https://forum.level1techs.com/t/native-kali-linux-on-a-87-walmart-tablet/262632) | gpu
