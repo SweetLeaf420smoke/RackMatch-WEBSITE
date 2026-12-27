@@ -1,29 +1,25 @@
-# RackMatch leads — updated 2026-12-27 05:41 UTC
+# RackMatch leads — updated 2026-12-27 15:19 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 11 matches
-- STH: ok, 20 items, 1 matches
+- Level1Techs: ok, 30 items, 8 matches
+- STH: ok, 20 items, 2 matches
 
 ## Threads (newest first)
 
-- Wed, 23 Dec 2026 | Level1Techs | [Proliant? Yes. How old? a lot. Useful? you bet!](https://forum.level1techs.com/t/proliant-yes-how-old-a-lot-useful-you-bet/262549) | psu
-  > AI Disclosure: my goal is to only use AI to easier research for parts, compatibility or issues that rise within the build itself. all other work is done by my hands, made out of human flesh. So after watching ‘Reject Microsoft and Google, Embrace FygoOS’, I’d thought I’d finally give it a go. I went for more research in the forums and decided to register, found the competition and motivated me eno
-- Wed, 23 Dec 2026 | Level1Techs | [Biostar Z690a Valkyrie](https://forum.level1techs.com/t/biostar-z690a-valkyrie/262536) | power usage
-  > OK, so I’m getting a little tired of the monstrous idle power usage of my Threadripper 3960X. I’m currently running it with two CCDs disabled and a bunch of other power optimisations, and it’s still yanking 170W from the wall at idle (not counting the GPUs). Given power prices in the UK are going up again soon, this isn’t something I can live with. Soooo…I’m looking for an alternative that’ll stil
 - Thu, 24 Dec 2026 | Level1Techs | [Xe-serve Intel Arc B70 adventures](https://forum.level1techs.com/t/xe-serve-intel-arc-b70-adventures/262590) | gpu
   > xe-serve (v0.19.0, github.com/SergiioB/xe-serve ) is a standalone C++20 inference engine that talks directly to Intel’s Level Zero API – no oneAPI toolkit install, no SYCL runtime, no PyTorch, no llama.cpp. It’s basically about 1,200 OpenCL kernels targeting bmg_g31 i.e. the Battlemage GPU. You might recall I’ve recently been saying “the CUDA hour is late” – here’s another datapoint for you. This 
 - Thu, 24 Dec 2026 | Level1Techs | [I started building my sovereign system](https://forum.level1techs.com/t/i-started-building-my-sovereign-system/262573) | gpu, rack
   > AI Disclosure: I use AI as a planning, documentation, and review sounding board, but all architecture decisions, Linux/OPNsense changes, and troubleshooting are hands-on and verified by me on bare metal. Jumping in a little late, but this thread hit right in the middle of a rebuild I’m already neck-deep in. About me: Network engineer with a couple decades in IT, finally putting the same discipline
-- Thu, 24 Dec 2026 | Level1Techs | [Dual EPYC MoE offload testing: 95B-A7B was CPU-bound, DeepSeek-V4.1-Flash flipped to RAM-bandwidth-bound](https://forum.level1techs.com/t/dual-epyc-moe-offload-testing-95b-a7b-was-cpu-bound-deepseek-v4-1-flash-flipped-to-ram-bandwidth-bound/262572) | gpu
-  > People argue a lot about whether 2-channel RAM kills MoE offloading or if you really need an 8-to-16-channel server. I ran a controlled channel and core sweep on my Dual EPYC 7452 box (64C, NPS=4, 16x64GB DDR4-2933) in pure RAW decode (T=0.0, no spec decode) to see where the bottleneck actually lands. What flipped between the two models On Mistral 5 Nano 95B (6.7B active, 1x V100-16GB), RAM channe
+- Sun, 27 Dec 2026 | STH | [openbmc on Datto / Asrock Rack OCT-D1541D4U, D1541D4U-2T8R, D1541D4U-2O8R](https://forums.servethehome.com/index.php?threads/openbmc-on-datto-asrock-rack-oct-d1541d4u-d1541d4u-2t8r-d1541d4u-2o8r.57036/) | rack
+  > 
+- Sun, 27 Dec 2026 | STH | [HPE DL380 Gen10 + Intel Optane PMem 100 – CPLD firmware, third-party DIMMs and GPU compatibility](https://forums.servethehome.com/index.php?threads/hpe-dl380-gen10-intel-optane-pmem-100-cpld-firmware-third-party-dimms-and-gpu-compatibility.57064/) | gpu
+  > 
 - Sun, 27 Dec 2026 | Level1Techs | [Proxmox VM GPU there but not there](https://forum.level1techs.com/t/proxmox-vm-gpu-there-but-not-there/262712) | gpu
   > I have a proxmox VM running Linux Mint. It has an old Tesla p40 I plan to use for home AI fun. I have the card passed through and it shows in the VM. From inside the VM Neofetch shows all the correct info and the device manager sees and installs the correct drivers I need. The problem is nvidia-smi and nvtop dont see the card. Is there a senario where this can happen? At one point I did have the c
 - Sun, 27 Dec 2026 | Level1Techs | [Fixing fan noise on a Radeon Pro W6800](https://forum.level1techs.com/t/fixing-fan-noise-on-a-radeon-pro-w6800/262704) | gpu
   > I’ve bought a Radeon Pro W6800 over a year ago for a multi-monitor setup. It’s worked well and I’ve moved the whole system to a new case as the older one kinda starved everything of airflow. Unfortunately it’s developed that osculating hum annoying fan noise. With normal GPU fans, I’d just take off the shroud and carefully apply a silicon spray lubricant to the fan motors and that usually fixes it
-- Sat, 26 Dec 2026 | STH | [12TB SAS Drives + 3090 FE](https://forums.servethehome.com/index.php?threads/12tb-sas-drives-3090-fe.57059/) | 3090
-  > 
 - Fri, 25 Dec 2026 | Level1Techs | [Skynet or something - my pooled LLM lab](https://forum.level1techs.com/t/skynet-or-something-my-pooled-llm-lab/262623) | rack
   > Hey all, just wanted to share (and get feedback on) a project I decided to dive into during my time off from doing IT for someone else. I’m a systems administrator by trade and have done this professionally for the last few years since finishing school. AI took over, and I felt like going into the new year I should probably get more involved with the greater ecosystem than my limited usage of prof
 - Fri, 25 Dec 2026 | Level1Techs | [Native Kali Linux on a $87 Walmart tablet](https://forum.level1techs.com/t/native-kali-linux-on-a-87-walmart-tablet/262632) | gpu
