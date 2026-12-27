@@ -1,8 +1,8 @@
-# RackMatch leads — updated 2026-12-26 23:39 UTC
+# RackMatch leads — updated 2026-12-27 05:41 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
+- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 11 matches
 - STH: ok, 20 items, 1 matches
 
@@ -10,10 +10,6 @@
 
 - Wed, 23 Dec 2026 | Level1Techs | [Proliant? Yes. How old? a lot. Useful? you bet!](https://forum.level1techs.com/t/proliant-yes-how-old-a-lot-useful-you-bet/262549) | psu
   > AI Disclosure: my goal is to only use AI to easier research for parts, compatibility or issues that rise within the build itself. all other work is done by my hands, made out of human flesh. So after watching ‘Reject Microsoft and Google, Embrace FygoOS’, I’d thought I’d finally give it a go. I went for more research in the forums and decided to register, found the competition and motivated me eno
-- Wed, 23 Dec 2026 | Level1Techs | [PNY returned failing RTX 4090 unfixed (now 24 uncorrectable VRAM errors / 21 remapped rows), says ECC/row-remap checks are "outside standard RMA testing"](https://forum.level1techs.com/t/pny-returned-failing-rtx-4090-unfixed-now-24-uncorrectable-vram-errors-21-remapped-rows-says-ecc-row-remap-checks-are-outside-standard-rma-testing/262489) | 4090, gpu, psu
-  > I’m sharing a fully documented warranty/RMA experience with PNY Technologies on an in-warranty PNY GeForce RTX 4090 24GB (`VCG409024TFXPB1`, purchased Feb 2, 2024 in a Build Redux prebuilt, under PNY’s 3-year warranty through Feb 2027). **The hardware defect (InfoROM + Windows Logs)** - Before shipping the card, NVIDIA’s `nvidia-smi -q -d ROW_REMAPPER,ECC` logged aggregate uncorrectable DRAM error
-- Wed, 23 Dec 2026 | Level1Techs | [Ideas of what to do with a 12gb 5070, 64gb ram & Ryzen 7700x?](https://forum.level1techs.com/t/ideas-of-what-to-do-with-a-12gb-5070-64gb-ram-ryzen-7700x/262502) | gpu
-  > Hey yall, new guy & relatively new to linux. What are some things you’ve set an Open Model out to do with this type of hardware? ( 12gb gpu, 64gb of ram ). Other than doing some basic coding (checking projects & log files for me). I’m going to have it help send/reply to Realtor e-mails for a land-search I’m doing in a particular area, to sort out good leads that fit my criteria. I just finished se
 - Wed, 23 Dec 2026 | Level1Techs | [Biostar Z690a Valkyrie](https://forum.level1techs.com/t/biostar-z690a-valkyrie/262536) | power usage
   > OK, so I’m getting a little tired of the monstrous idle power usage of my Threadripper 3960X. I’m currently running it with two CCDs disabled and a bunch of other power optimisations, and it’s still yanking 170W from the wall at idle (not counting the GPUs). Given power prices in the UK are going up again soon, this isn’t something I can live with. Soooo…I’m looking for an alternative that’ll stil
 - Thu, 24 Dec 2026 | Level1Techs | [Xe-serve Intel Arc B70 adventures](https://forum.level1techs.com/t/xe-serve-intel-arc-b70-adventures/262590) | gpu
@@ -22,6 +18,10 @@
   > AI Disclosure: I use AI as a planning, documentation, and review sounding board, but all architecture decisions, Linux/OPNsense changes, and troubleshooting are hands-on and verified by me on bare metal. Jumping in a little late, but this thread hit right in the middle of a rebuild I’m already neck-deep in. About me: Network engineer with a couple decades in IT, finally putting the same discipline
 - Thu, 24 Dec 2026 | Level1Techs | [Dual EPYC MoE offload testing: 95B-A7B was CPU-bound, DeepSeek-V4.1-Flash flipped to RAM-bandwidth-bound](https://forum.level1techs.com/t/dual-epyc-moe-offload-testing-95b-a7b-was-cpu-bound-deepseek-v4-1-flash-flipped-to-ram-bandwidth-bound/262572) | gpu
   > People argue a lot about whether 2-channel RAM kills MoE offloading or if you really need an 8-to-16-channel server. I ran a controlled channel and core sweep on my Dual EPYC 7452 box (64C, NPS=4, 16x64GB DDR4-2933) in pure RAW decode (T=0.0, no spec decode) to see where the bottleneck actually lands. What flipped between the two models On Mistral 5 Nano 95B (6.7B active, 1x V100-16GB), RAM channe
+- Sun, 27 Dec 2026 | Level1Techs | [Proxmox VM GPU there but not there](https://forum.level1techs.com/t/proxmox-vm-gpu-there-but-not-there/262712) | gpu
+  > I have a proxmox VM running Linux Mint. It has an old Tesla p40 I plan to use for home AI fun. I have the card passed through and it shows in the VM. From inside the VM Neofetch shows all the correct info and the device manager sees and installs the correct drivers I need. The problem is nvidia-smi and nvtop dont see the card. Is there a senario where this can happen? At one point I did have the c
+- Sun, 27 Dec 2026 | Level1Techs | [Fixing fan noise on a Radeon Pro W6800](https://forum.level1techs.com/t/fixing-fan-noise-on-a-radeon-pro-w6800/262704) | gpu
+  > I’ve bought a Radeon Pro W6800 over a year ago for a multi-monitor setup. It’s worked well and I’ve moved the whole system to a new case as the older one kinda starved everything of airflow. Unfortunately it’s developed that osculating hum annoying fan noise. With normal GPU fans, I’d just take off the shroud and carefully apply a silicon spray lubricant to the fan motors and that usually fixes it
 - Sat, 26 Dec 2026 | STH | [12TB SAS Drives + 3090 FE](https://forums.servethehome.com/index.php?threads/12tb-sas-drives-3090-fe.57059/) | 3090
   > 
 - Fri, 25 Dec 2026 | Level1Techs | [Skynet or something - my pooled LLM lab](https://forum.level1techs.com/t/skynet-or-something-my-pooled-llm-lab/262623) | rack
