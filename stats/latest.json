@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T11:55:01.705768Z",
+ "generated": "2026-12-27T12:01:55.114074Z",
  "range": [
-  "2026-10-27",
-  "2026-12-26"
+  "2026-10-28",
+  "2026-12-27"
  ],
  "gsc": {
   "by_date": {
@@ -169,6 +169,17 @@
    },
    {
     "dims": [
+     "2026-12-26"
+    ],
+    "metrics": [
+     8.0,
+     8.0,
+     100.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "2026-12-19"
     ],
     "metrics": [
@@ -225,17 +236,6 @@
    {
     "dims": [
      "2026-12-18"
-    ],
-    "metrics": [
-     6.0,
-     6.0,
-     100.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
-     "2026-12-26"
     ],
     "metrics": [
      6.0,
@@ -499,6 +499,17 @@
    },
    {
     "dims": [
+     "2026-12-27"
+    ],
+    "metrics": [
+     2.0,
+     2.0,
+     100.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "2026-11-02"
     ],
     "metrics": [
@@ -538,8 +549,8 @@
      null
     ],
     "metrics": [
-     278.0,
-     12.59352518
+     282.0,
+     12.41489362
     ]
    },
    {
@@ -637,8 +648,8 @@
      "https://rackmatch.net/c13-vs-c19"
     ],
     "metrics": [
-     16.0,
-     1.625
+     17.0,
+     1.52941176
     ]
    },
    {
@@ -697,6 +708,15 @@
    },
    {
     "dims": [
+     "https://rackmatch.net/c19-vs-c20"
+    ],
+    "metrics": [
+     6.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "https://rackmatch.net/nvidia-dgx-h100-power-cord"
     ],
     "metrics": [
@@ -710,15 +730,6 @@
     ],
     "metrics": [
      6.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
-     "https://rackmatch.net/c19-vs-c20"
-    ],
-    "metrics": [
-     5.0,
      0.0
     ]
    },
@@ -743,6 +754,15 @@
    {
     "dims": [
      "https://rackmatch.net/c13-to-c20-power-cord"
+    ],
+    "metrics": [
+     4.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
+     "https://rackmatch.net/pdu-power-cord-compatibility"
     ],
     "metrics": [
      4.0,
@@ -909,15 +929,6 @@
     "metrics": [
      2.0,
      121.5
-    ]
-   },
-   {
-    "dims": [
-     "https://rackmatch.net/pdu-power-cord-compatibility"
-    ],
-    "metrics": [
-     2.0,
-     0.0
     ]
    },
    {
@@ -1107,7 +1118,7 @@
      "United States"
     ],
     "metrics": [
-     75.0
+     77.0
     ]
    },
    {
@@ -1131,7 +1142,7 @@
      "Japan"
     ],
     "metrics": [
-     16.0
+     17.0
     ]
    },
    {
@@ -1139,7 +1150,7 @@
      "China"
     ],
     "metrics": [
-     15.0
+     16.0
     ]
    },
    {
@@ -1851,6 +1862,15 @@
    {
     "dims": [
      "2026-12-24"
+    ],
+    "metrics": [
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-27"
     ],
     "metrics": [
      1.0,
