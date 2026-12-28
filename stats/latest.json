@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T12:01:55.114074Z",
+ "generated": "2026-12-28T14:47:11.928959Z",
  "range": [
-  "2026-10-28",
-  "2026-12-27"
+  "2026-10-29",
+  "2026-12-28"
  ],
  "gsc": {
   "by_date": {
@@ -510,6 +510,17 @@
    },
    {
     "dims": [
+     "2026-12-28"
+    ],
+    "metrics": [
+     2.0,
+     2.0,
+     100.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "2026-11-02"
     ],
     "metrics": [
@@ -549,8 +560,8 @@
      null
     ],
     "metrics": [
-     282.0,
-     12.41489362
+     284.0,
+     12.32746479
     ]
    },
    {
@@ -630,8 +641,8 @@
      "https://rackmatch.net/"
     ],
     "metrics": [
-     88.0,
-     38.375
+     89.0,
+     37.94382022
     ]
    },
    {
@@ -924,6 +935,15 @@
    },
    {
     "dims": [
+     "https://rackmatch.net/lenovo-thinksystem-sr650-v3-apc-ap8853"
+    ],
+    "metrics": [
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
      "https://rackmatch.net/nvidia-dgx-h200-power-cord/"
     ],
     "metrics": [
@@ -1068,15 +1088,6 @@
    },
    {
     "dims": [
-     "https://rackmatch.net/lenovo-thinksystem-sr650-v3-apc-ap8853"
-    ],
-    "metrics": [
-     1.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
      "https://rackmatch.net/nvidia-dgx-h100-power-cord/"
     ],
     "metrics": [
@@ -1118,7 +1129,7 @@
      "United States"
     ],
     "metrics": [
-     77.0
+     78.0
     ]
    },
    {
@@ -1126,7 +1137,7 @@
      "Singapore"
     ],
     "metrics": [
-     46.0
+     47.0
     ]
    },
    {
@@ -1871,6 +1882,15 @@
    {
     "dims": [
      "2026-12-27"
+    ],
+    "metrics": [
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-28"
     ],
     "metrics": [
      1.0,
