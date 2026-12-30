@@ -1,17 +1,21 @@
-# RackMatch leads — updated 2026-12-30 16:04 UTC
+# RackMatch leads — updated 2026-12-30 22:04 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 7 matches
+- Level1Techs: ok, 30 items, 9 matches
 - STH: ok, 20 items, 2 matches
 
 ## Threads (newest first)
 
-- Wed, 30 Dec 2026 | STH | [openbmc on Datto / Asrock Rack OCT-D1541D4U, D1541D4U-2T8R, D1541D4U-2O8R](https://forums.servethehome.com/index.php?threads/openbmc-on-datto-asrock-rack-oct-d1541d4u-d1541d4u-2t8r-d1541d4u-2o8r.57036/) | rack
+- Wed, 30 Dec 2026 | STH | [My new favorite UPS. APC SMTL1500RM3UC](https://forums.servethehome.com/index.php?threads/my-new-favorite-ups-apc-smtl1500rm3uc.57011/) | ups
   > 
 - Wed, 30 Dec 2026 | STH | [Inference box sizing: 2x24GB vs 1x48GB for 70B-class models — VRAM, PSU and tok/s notes](https://forums.servethehome.com/index.php?threads/inference-box-sizing-2x24gb-vs-1x48gb-for-70b-class-models-vram-psu-and-tok-s-notes.57086/) | psu
   > 
+- Wed, 30 Dec 2026 | Level1Techs | [iGPU recommendation for HTPC Win build](https://forum.level1techs.com/t/igpu-recommendation-for-htpc-win-build/262875) | gpu
+  > Going to build a Win11 HTPC using a Fractal Design case. Just want to do light web browsing, but mostly YT/movie streaming on a cheap LG 49" 4K/120 Hz TV. What I wanted to know is the igpu on a Ryzen 9600X better than graphics on the Intel 250K? Win11. The case is the one that has a PCIe 4.0 riser cable, so I’m thinking of maybe using an NVidia 3060/8 GB GPU. Would that be worth the upgrade? I’ve 
+- Wed, 30 Dec 2026 | Level1Techs | [My Devember build and slow project](https://forum.level1techs.com/t/my-devember-build-and-slow-project/262887) | amp
+  > AI Disclosure: Mostly Lumo. Learning and help when I collected what I needed to do the project like how many and what size is needed to remove most of my wall warts. To helping me when i get stuck and have a specific issue. So I have several First is my learning and using Proxmox as I am a first time learning. Second, I wanted to get rid of my wall warts and combine to one plug and fewer power str
 - Wed, 30 Dec 2026 | Level1Techs | [Deepseek Build Advice 10k to 15k budget](https://forum.level1techs.com/t/deepseek-build-advice-10k-to-15k-budget/262840) | psu, rack
   > So, I’m thinking about building a system around this motherboard “ASRock Rack ROME2D16-2T” it’s got 2 CPU slots and the 8 memory slots per CPU. The PCI slots are wired to each CPU depending on the slot. How does that interact with engines like vLLM, Project Maya, Strata. If I’m getting 2 GPUs to start with, would I put one in CPU0 slot and the other in a CPU1 slot to ensure I’m getting the total e
 - Tue, 29 Dec 2026 | Level1Techs | [This Year in AROS: 2026 recap of an AmigaOS-compatible open source OS](https://forum.level1techs.com/t/this-year-in-aros-2026-recap-of-an-amigaos-compatible-open-source-os/262803) | gpu
