@@ -1,13 +1,17 @@
-# RackMatch leads — updated 2026-12-29 22:13 UTC
+# RackMatch leads — updated 2026-12-30 06:20 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
 - Level1Techs: ok, 30 items, 8 matches
-- STH: ok, 20 items, 1 matches
+- STH: ok, 20 items, 2 matches
 
 ## Threads (newest first)
 
+- Wed, 30 Dec 2026 | STH | [openbmc on Datto / Asrock Rack OCT-D1541D4U, D1541D4U-2T8R, D1541D4U-2O8R](https://forums.servethehome.com/index.php?threads/openbmc-on-datto-asrock-rack-oct-d1541d4u-d1541d4u-2t8r-d1541d4u-2o8r.57036/) | rack
+  > 
+- Wed, 30 Dec 2026 | Level1Techs | [Deepseek Build Advice 10k to 15k budget](https://forum.level1techs.com/t/deepseek-build-advice-10k-to-15k-budget/262840) | psu, rack
+  > So, I’m thinking about building a system around this motherboard “ASRock Rack ROME2D16-2T” it’s got 2 CPU slots and the 8 memory slots per CPU. The PCI slots are wired to each CPU depending on the slot. How does that interact with engines like vLLM, Project Maya, Strata. If I’m getting 2 GPUs to start with, would I put one in CPU0 slot and the other in a CPU1 slot to ensure I’m getting the total e
 - Tue, 29 Dec 2026 | STH | [AsRock Rack X470D4U MB Temp -29 C](https://forums.servethehome.com/index.php?threads/asrock-rack-x470d4u-mb-temp-29-c.56775/) | rack
   > 
 - Tue, 29 Dec 2026 | Level1Techs | [This Year in AROS: 2026 recap of an AmigaOS-compatible open source OS](https://forum.level1techs.com/t/this-year-in-aros-2026-recap-of-an-amigaos-compatible-open-source-os/262803) | gpu
@@ -18,8 +22,6 @@
   > Hi all, We’re planning a single on-prem server to run a private retrieval-augmented (RAG) document assistant for an office, so internal documents never leave the building. Expected load is light: maybe 10-20 users, a few concurrent requests at peak, mostly long-context questions over PDFs and spreadsheets. The options we’re weighing: Two 24GB consumer cards (e.g. 2x RTX 3090/4090) with tensor para
 - Tue, 29 Dec 2026 | Level1Techs | [Proxmox Beginner needs some hand-holding with its storage configuration](https://forum.level1techs.com/t/proxmox-beginner-needs-some-hand-holding-with-its-storage-configuration/262817) | rack
   > Hi, I’m a bit ashamed to ask for help about the fundamentals with Proxmox, I got sick over the winter break and am still distracted by brain fog. Unfortunately I have never really gotten into Proxmox and want to close that educational gap. Before I get started I wanted to ask how the following can be achieved. Hardware details about the used box: ASRock DeskMeet X300 , 3700X (8 Cores/16 Threads Ze
-- Sun, 27 Dec 2026 | Level1Techs | [Validating 4050 15x faster zLLM news](https://forum.level1techs.com/t/validating-4050-15x-faster-zllm-news/262732) | gpu
-  > I was reading the news this morning and happened on this article. While a tad apples/oranges 15x seemed a bit sus, so I fired up my 14900/4080 laptop to validate. On the up side the zLLM git repo has a benchmarking.md that is fairly easy to follow. The TL;DR is that 15x is with a 2-vCPU AMD EPYC KVM VM with virtio-blk disk storage so it’s a bit contrived. A 4050 laptop would never see that level o
 - Sun, 27 Dec 2026 | Level1Techs | [PCIe GPU cutting power/isolation on demand](https://forum.level1techs.com/t/pcie-gpu-cutting-power-isolation-on-demand/262733) | gpu, psu
   > Hi, anyone has some experience on isolating PCIe device (GPU in my case)? Would like if powering down, flipping a switch between enabling/disabling would be enough. I found ADT-Link ADT-R33G riser but have few questions about it: if no external power is connected to riser and jumpers on riser are in external power position and external power prom PSU to GPU is cut, would PC boot and ignore GPU wha
 - Mon, 28 Dec 2026 | Level1Techs | [SP3 Boards EOL, where to get a non scalped board?/price speculation](https://forum.level1techs.com/t/sp3-boards-eol-where-to-get-a-non-scalped-board-price-speculation/262774) | rack
