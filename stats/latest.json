@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T13:06:35.030445Z",
+ "generated": "2026-12-31T13:27:05.933374Z",
  "range": [
-  "2026-10-31",
-  "2026-12-30"
+  "2026-11-01",
+  "2026-12-31"
  ],
  "gsc": {
   "by_date": {
@@ -455,6 +455,17 @@
    },
    {
     "dims": [
+     "2026-12-30"
+    ],
+    "metrics": [
+     3.0,
+     3.0,
+     66.66666667,
+     4.33333333
+    ]
+   },
+   {
+    "dims": [
      "2026-11-06"
     ],
     "metrics": [
@@ -532,17 +543,6 @@
    },
    {
     "dims": [
-     "2026-12-30"
-    ],
-    "metrics": [
-     2.0,
-     2.0,
-     100.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
      "2026-11-02"
     ],
     "metrics": [
@@ -573,6 +573,17 @@
      100.0,
      0.0
     ]
+   },
+   {
+    "dims": [
+     "2026-12-31"
+    ],
+    "metrics": [
+     1.0,
+     1.0,
+     0.0,
+     13.0
+    ]
    }
   ],
   "by_source": [
@@ -582,8 +593,8 @@
      null
     ],
     "metrics": [
-     292.0,
-     12.03767123
+     294.0,
+     12.04421769
     ]
    },
    {
@@ -957,6 +968,15 @@
    },
    {
     "dims": [
+     "https://rackmatch.net/dell-poweredge-r760-power-cord/"
+    ],
+    "metrics": [
+     2.0,
+     6.5
+    ]
+   },
+   {
+    "dims": [
      "https://rackmatch.net/lenovo-thinksystem-sr650-v3-apc-ap8853"
     ],
     "metrics": [
@@ -971,6 +991,15 @@
     "metrics": [
      2.0,
      121.5
+    ]
+   },
+   {
+    "dims": [
+     "https://rackmatch.net/what-power-cord-does-my-server-need/"
+    ],
+    "metrics": [
+     2.0,
+     9.0
     ]
    },
    {
@@ -1056,15 +1085,6 @@
    },
    {
     "dims": [
-     "https://rackmatch.net/dell-poweredge-r760-power-cord/"
-    ],
-    "metrics": [
-     1.0,
-     0.0
-    ]
-   },
-   {
-    "dims": [
      "https://rackmatch.net/dell-poweredge-r760-raritan-px3-5496v"
     ],
     "metrics": [
@@ -1137,15 +1157,6 @@
    },
    {
     "dims": [
-     "https://rackmatch.net/what-power-cord-does-my-server-need/"
-    ],
-    "metrics": [
-     1.0,
-     5.0
-    ]
-   },
-   {
-    "dims": [
      "https://rackmatch.vercel.app/bom/?example=1"
     ],
     "metrics": [
@@ -1197,7 +1208,7 @@
    },
    {
     "dims": [
-     "Canada"
+     "Brazil"
     ],
     "metrics": [
      10.0
@@ -1205,10 +1216,10 @@
    },
    {
     "dims": [
-     "Brazil"
+     "Canada"
     ],
     "metrics": [
-     9.0
+     10.0
     ]
    },
    {
@@ -1277,6 +1288,14 @@
    },
    {
     "dims": [
+     "Philippines"
+    ],
+    "metrics": [
+     3.0
+    ]
+   },
+   {
+    "dims": [
      "Russia"
     ],
     "metrics": [
@@ -1302,14 +1321,6 @@
    {
     "dims": [
      "Norway"
-    ],
-    "metrics": [
-     2.0
-    ]
-   },
-   {
-    "dims": [
-     "Philippines"
     ],
     "metrics": [
      2.0
@@ -1943,6 +1954,24 @@
     "metrics": [
      1.0,
      0.0
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-30"
+    ],
+    "metrics": [
+     1.0,
+     13.0
+    ]
+   },
+   {
+    "dims": [
+     "2026-12-31"
+    ],
+    "metrics": [
+     1.0,
+     13.0
     ]
    }
   ]
