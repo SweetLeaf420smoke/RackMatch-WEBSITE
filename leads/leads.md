@@ -1,9 +1,9 @@
-# RackMatch leads — updated 2027-01-01 12:47 UTC
+# RackMatch leads — updated 2027-01-01 22:14 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
-- Level1Techs: ok, 30 items, 13 matches
+- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- Level1Techs: ok, 30 items, 12 matches
 - STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
@@ -16,10 +16,6 @@
   > Good day all, I’d love to get some feedback from anyone willing to share their thoughts on a project I’m starting this weekend. A little background, I’ve had exposure to different flavors of Linux for the last 20 years or so, but mostly in very specific and controlled server use cases outside of some dabbling in virtual machine labs here and there. In the last few years, I’ve made a concerted effo
 - Wed, 30 Dec 2026 | Level1Techs | [Deepseek Build Advice 10k to 15k budget](https://forum.level1techs.com/t/deepseek-build-advice-10k-to-15k-budget/262840) | psu, rack
   > So, I’m thinking about building a system around this motherboard “ASRock Rack ROME2D16-2T” it’s got 2 CPU slots and the 8 memory slots per CPU. The PCI slots are wired to each CPU depending on the slot. How does that interact with engines like vLLM, Project Maya, Strata. If I’m getting 2 GPUs to start with, would I put one in CPU0 slot and the other in a CPU1 slot to ensure I’m getting the total e
-- Tue, 29 Dec 2026 | Level1Techs | [The Junkyard 12SFF Build](https://forum.level1techs.com/t/the-junkyard-12sff-build/262823) | psu, rack
-  > AI Disclosure: I vibe coded the kernel driver needed for fan control and used an LLM for various queries related to the OS and software as I usually do. Other than these, human made. I’m waaay late to this, and didn’t properly document this project. But I figured I’ll do it because of Devember. I got off to a slow start and am generally having a bad case of the blues (hence the red), so I didn’t d
-- Tue, 29 Dec 2026 | Level1Techs | [Proxmox Beginner needs some hand-holding with its storage configuration](https://forum.level1techs.com/t/proxmox-beginner-needs-some-hand-holding-with-its-storage-configuration/262817) | rack
-  > Hi, I’m a bit ashamed to ask for help about the fundamentals with Proxmox, I got sick over the winter break and am still distracted by brain fog. Unfortunately I have never really gotten into Proxmox and want to close that educational gap. Before I get started I wanted to ask how the following can be achieved. Hardware details about the used box: ASRock DeskMeet X300 , 3700X (8 Cores/16 Threads Ze
 - Thu, 31 Dec 2026 | Level1Techs | [Ryzen 9700X / ASRock B850I consistently freezes ~4h 28m after boot in Windows and Linux](https://forum.level1techs.com/t/ryzen-9700x-asrock-b850i-consistently-freezes-4h-28m-after-boot-in-windows-and-linux/262903) | gpu, psu
   > I’ve been troubleshooting a rather odd issue with my small form factor PC i built several months ago and wanted to see if anyone has encountered something similar or has suggestions for further debugging. The computer consistently hard freezes approximately 4 hours and 28 minutes after boot in both Windows and Linux. It typically happens while idle, although I’ve also reproduced it during active u
 - Thu, 31 Dec 2026 | Level1Techs | [Opinion on investing in more V100s in 2027](https://forum.level1techs.com/t/opinion-on-investing-in-more-v100s-in-2027/262928) | gpu
@@ -32,6 +28,8 @@
   > Hi, help me out please, loosing my mind… Have M4 Mac Mini 16GB. Afraid to buy used 3090 older than 5 years. Do I sell and buy ryzen halo or keep it with it, Do I sell and buy Studio M5 64GB, Do I do something better… Feel constrained with 16GB M4; can’t run Xcode and vscode without paging. CPU is fine. Did not try gaming; Apple eating a lot of that 256GB disk it has, waiting for external SSD to ar
 - Fri, 01 Jan 2027 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
   > 
+- Fri, 01 Jan 2027 | Level1Techs | [Surge Protector causing degraded PCIE link speeds?](https://forum.level1techs.com/t/surge-protector-causing-degraded-pcie-link-speeds/262965) | gpu, power usage, psu
+  > I’ve been doing this for a few decades and I don’t think I’ve ever experienced this. I recently purchased a GE surge protector from Microcenter. I changed my power situation for my inference host and decided to just buy a new one rather than using an old one I had laying around. My host has 3x 9700’s running on an AMD EPYC 9175F, ASRock TURIND8X-2T mobo. My PSU is a Seasonic Titanium 1600W Prime T
 - Fri, 01 Jan 2027 | Level1Techs | [HBA and Backplane issue](https://forum.level1techs.com/t/hba-and-backplane-issue/262942) | rack
   > So, I have an Adaptec hba ultra 1200p-32i, connected to a Windows-based Threadripper system. It’s got SAS and SATA drives happily humming away connected to it. Recently I bought this Amazon.com: StarTech 4-Bay U.2 NVMe Mobile Rack for 5.25in (4U2525-SAS-BACKPLANE) | 2.5in SFF-8639 SSDs, Backplane, 7-15mm, Up to 32Gbps per drive, Mini-SAS HD cables incl, Removeable trays, Blower fans : Electronics 
 - Fri, 01 Jan 2027 | Level1Techs | [Down The Homelab Hole I Go!](https://forum.level1techs.com/t/down-the-homelab-hole-i-go/262949) | gpu
