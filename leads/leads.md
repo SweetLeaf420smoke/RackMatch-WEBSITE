@@ -1,15 +1,13 @@
-# RackMatch leads — updated 2026-12-31 16:23 UTC
+# RackMatch leads — updated 2027-01-01 01:23 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
 - TomsHW-PSU: ERROR mismatched tag: line 77, column 2
-- Level1Techs: ok, 30 items, 11 matches
+- Level1Techs: ok, 30 items, 13 matches
 - STH: ok, 20 items, 1 matches
 
 ## Threads (newest first)
 
-- Wed, 30 Dec 2026 | STH | [My new favorite UPS. APC SMTL1500RM3UC](https://forums.servethehome.com/index.php?threads/my-new-favorite-ups-apc-smtl1500rm3uc.57011/) | ups
-  > 
 - Wed, 30 Dec 2026 | Level1Techs | [iGPU recommendation for HTPC Win build](https://forum.level1techs.com/t/igpu-recommendation-for-htpc-win-build/262875) | gpu
   > Going to build a Win11 HTPC using a Fractal Design case. Just want to do light web browsing, but mostly YT/movie streaming on a cheap LG 49" 4K/120 Hz TV. What I wanted to know is the igpu on a Ryzen 9600X better than graphics on the Intel 250K? Win11. The case is the one that has a PCIe 4.0 riser cable, so I’m thinking of maybe using an NVidia 3060/8 GB GPU. Would that be worth the upgrade? I’ve 
 - Wed, 30 Dec 2026 | Level1Techs | [My Devember build and slow project](https://forum.level1techs.com/t/my-devember-build-and-slow-project/262887) | amp
@@ -28,7 +26,13 @@
   > Hi, I’m a bit ashamed to ask for help about the fundamentals with Proxmox, I got sick over the winter break and am still distracted by brain fog. Unfortunately I have never really gotten into Proxmox and want to close that educational gap. Before I get started I wanted to ask how the following can be achieved. Hardware details about the used box: ASRock DeskMeet X300 , 3700X (8 Cores/16 Threads Ze
 - Thu, 31 Dec 2026 | Level1Techs | [Ryzen 9700X / ASRock B850I consistently freezes ~4h 28m after boot in Windows and Linux](https://forum.level1techs.com/t/ryzen-9700x-asrock-b850i-consistently-freezes-4h-28m-after-boot-in-windows-and-linux/262903) | gpu, psu
   > I’ve been troubleshooting a rather odd issue with my small form factor PC i built several months ago and wanted to see if anyone has encountered something similar or has suggestions for further debugging. The computer consistently hard freezes approximately 4 hours and 28 minutes after boot in both Windows and Linux. It typically happens while idle, although I’ve also reproduced it during active u
+- Thu, 31 Dec 2026 | Level1Techs | [Opinion on investing in more V100s in 2027](https://forum.level1techs.com/t/opinion-on-investing-in-more-v100s-in-2027/262928) | gpu
+  > I’m curious to hear the sentiment here on purchasing a 4x V100 32GB SXM2 system in 2027. They would cost >$3K USD for just the 4 modules. If cloud tokens or even cloud GPU rental rates stay constant, it is a horrible investment at my present usage rate. It gets even worse when I consider my electricity costs. Its a lot of cash for such old hardware. I presently have my 2x V100 32GB PCIe system, an
 - Thu, 31 Dec 2026 | Level1Techs | [Inferzero speed results on Intel Arc GPUs, as of 31 December 2026 🚀](https://forum.level1techs.com/t/inferzero-speed-results-on-intel-arc-gpus-as-of-31-december-2026/262912) | gpu
   > inferzero is a free, open-source engine I’m building from scratch to run AI models locally on Intel graphics, on Windows and Linux. The full table is in the image. All numbers are tokens per second on one GPU. “Reads” is a prompt of about 4,000 tokens, “writes” is the answer: These numbers include the version still in development. The official release may be a bit slower for now, but it should cat
+- Thu, 31 Dec 2026 | Level1Techs | [I built a NAS at the worst time, but found a decent case](https://forum.level1techs.com/t/i-built-a-nas-at-the-worst-time-but-found-a-decent-case/262930) | power consumption, psu
+  > Hello all, here’s a write up of me building a NAS using a 2U case. I’m a little scattered in the write-up below, but wanted to share my thoughts of this case so others can decide if they’d like it. Maybe someone will see a massive issue I overlooked? Who knows! Parts: See each section on why I chose what I did. Intel 10700 MSi B460M LSI 9305-16i 64GB DDR4 6x 4TB Seagate 7200rpm drives 4x Kingston 
 - Thu, 31 Dec 2026 | Level1Techs | [Buying advice, m4 + ryzen halo or studio 64gb](https://forum.level1techs.com/t/buying-advice-m4-ryzen-halo-or-studio-64gb/262917) | 3090
   > Hi, help me out please, loosing my mind… Have M4 Mac Mini 16GB. Afraid to buy used 3090 older than 5 years. Do I sell and buy ryzen halo or keep it with it, Do I sell and buy Studio M5 64GB, Do I do something better… Feel constrained with 16GB M4; can’t run Xcode and vscode without paging. CPU is fine. Did not try gaming; Apple eating a lot of that 256GB disk it has, waiting for external SSD to ar
+- Fri, 01 Jan 2027 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
+  > 
