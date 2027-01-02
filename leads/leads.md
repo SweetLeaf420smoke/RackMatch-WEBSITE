@@ -1,9 +1,9 @@
-# RackMatch leads — updated 2027-01-02 06:07 UTC
+# RackMatch leads — updated 2027-01-02 15:18 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
-- Level1Techs: ok, 30 items, 12 matches
+- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- Level1Techs: ok, 30 items, 14 matches
 - STH: ok, 20 items, 2 matches
 
 ## Threads (newest first)
@@ -24,12 +24,16 @@
   > Hello all, here’s a write up of me building a NAS using a 2U case. I’m a little scattered in the write-up below, but wanted to share my thoughts of this case so others can decide if they’d like it. Maybe someone will see a massive issue I overlooked? Who knows! Parts: See each section on why I chose what I did. Intel 10700 MSi B460M LSI 9305-16i 64GB DDR4 6x 4TB Seagate 7200rpm drives 4x Kingston 
 - Thu, 31 Dec 2026 | Level1Techs | [Buying advice, m4 + ryzen halo or studio 64gb](https://forum.level1techs.com/t/buying-advice-m4-ryzen-halo-or-studio-64gb/262917) | 3090
   > Hi, help me out please, loosing my mind… Have M4 Mac Mini 16GB. Afraid to buy used 3090 older than 5 years. Do I sell and buy ryzen halo or keep it with it, Do I sell and buy Studio M5 64GB, Do I do something better… Feel constrained with 16GB M4; can’t run Xcode and vscode without paging. CPU is fine. Did not try gaming; Apple eating a lot of that 256GB disk it has, waiting for external SSD to ar
+- Sat, 02 Jan 2027 | STH | [openbmc on Datto / Asrock Rack OCT-D1541D4U, D1541D4U-2T8R, D1541D4U-2O8R](https://forums.servethehome.com/index.php?threads/openbmc-on-datto-asrock-rack-oct-d1541d4u-d1541d4u-2t8r-d1541d4u-2o8r.57036/) | rack
+  > 
 - Sat, 02 Jan 2027 | STH | [Supermicro 826 left rack ear cable](https://forums.servethehome.com/index.php?threads/supermicro-826-left-rack-ear-cable.57102/) | rack
   > 
 - Sat, 02 Jan 2027 | Level1Techs | [What one Dell GB300 does in a week](https://forum.level1techs.com/t/what-one-dell-gb300-does-in-a-week/262976) | gpu
   > Put Inkling 2 Mini Base behind a chat template and it never stops talking. Even with the chat format’s own tokens transplanted in, 128 replies out of 128 ran to the token limit. It is Inkling 2 Mini before any chat training, and the first use its card suggests is “character and non-assistant persona training”. We have a persona dataset, and we had station B of the first journey to train on: Dell’s
-- Fri, 01 Jan 2027 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
-  > 
+- Sat, 02 Jan 2027 | Level1Techs | [My surplus farm](https://forum.level1techs.com/t/my-surplus-farm/262997) | psu
+  > As my first post here I wanted to show the surplus machines I’ve built so far and plan to build. Some configurations are officially unsupported but work nevertheless. Dell T630 18 bay: Dual Xeon E5-2690 v4 (28 cores) 256 GB DDR4 ECC, 8x 32G 2400 MT/s LSI SAS3008 IT mode (all software raid) 210 TB of HDD storage (raw) RTX A5000 Mellanox ConnectX-2 10G Dual 1100W PSU My only server grade system: Hom
+- Sat, 02 Jan 2027 | Level1Techs | [Devember 2026 build log: 3D-printed 1U rack shelf system](https://forum.level1techs.com/t/devember-2026-build-log-3d-printed-1u-rack-shelf-system/262998) | rack
+  > AI Disclosure: This is my own design, developed with AI assistance. Images shown elsewhere for this project may be renders, and not all parts have been test-printed yet — please check tolerances and fit for your own printer and hardware before relying on them. Project start: I’m building a modular 3D-printed rack shelf system, starting with a 1U 120mm-deep shelf for small homelab gear. The goal is
 - Fri, 01 Jan 2027 | Level1Techs | [Surge Protector causing degraded PCIE link speeds?](https://forum.level1techs.com/t/surge-protector-causing-degraded-pcie-link-speeds/262965) | gpu, power usage, psu
   > I’ve been doing this for a few decades and I don’t think I’ve ever experienced this. I recently purchased a GE surge protector from Microcenter. I changed my power situation for my inference host and decided to just buy a new one rather than using an old one I had laying around. My host has 3x 9700’s running on an AMD EPYC 9175F, ASRock TURIND8X-2T mobo. My PSU is a Seasonic Titanium 1600W Prime T
 - Fri, 01 Jan 2027 | Level1Techs | [HBA and Backplane issue](https://forum.level1techs.com/t/hba-and-backplane-issue/262942) | rack
