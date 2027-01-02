@@ -1,10 +1,10 @@
-# RackMatch leads — updated 2027-01-01 22:14 UTC
+# RackMatch leads — updated 2027-01-02 06:07 UTC
 
 ## Sources
 - reddit: ERROR HTTP Error 404: Not Found
-- TomsHW-PSU: ERROR mismatched tag: line 77, column 2
+- TomsHW-PSU: ERROR HTTP Error 403: Forbidden
 - Level1Techs: ok, 30 items, 12 matches
-- STH: ok, 20 items, 1 matches
+- STH: ok, 20 items, 2 matches
 
 ## Threads (newest first)
 
@@ -14,8 +14,6 @@
   > AI Disclosure: Mostly Lumo. Learning and help when I collected what I needed to do the project like how many and what size is needed to remove most of my wall warts. To helping me when i get stuck and have a specific issue. So I have several First is my learning and using Proxmox as I am a first time learning. Second, I wanted to get rid of my wall warts and combine to one plug and fewer power str
 - Wed, 30 Dec 2026 | Level1Techs | [Input Requested - OS & Other Questions re: Local AI Build](https://forum.level1techs.com/t/input-requested-os-other-questions-re-local-ai-build/262891) | 3090, gpu
   > Good day all, I’d love to get some feedback from anyone willing to share their thoughts on a project I’m starting this weekend. A little background, I’ve had exposure to different flavors of Linux for the last 20 years or so, but mostly in very specific and controlled server use cases outside of some dabbling in virtual machine labs here and there. In the last few years, I’ve made a concerted effo
-- Wed, 30 Dec 2026 | Level1Techs | [Deepseek Build Advice 10k to 15k budget](https://forum.level1techs.com/t/deepseek-build-advice-10k-to-15k-budget/262840) | psu, rack
-  > So, I’m thinking about building a system around this motherboard “ASRock Rack ROME2D16-2T” it’s got 2 CPU slots and the 8 memory slots per CPU. The PCI slots are wired to each CPU depending on the slot. How does that interact with engines like vLLM, Project Maya, Strata. If I’m getting 2 GPUs to start with, would I put one in CPU0 slot and the other in a CPU1 slot to ensure I’m getting the total e
 - Thu, 31 Dec 2026 | Level1Techs | [Ryzen 9700X / ASRock B850I consistently freezes ~4h 28m after boot in Windows and Linux](https://forum.level1techs.com/t/ryzen-9700x-asrock-b850i-consistently-freezes-4h-28m-after-boot-in-windows-and-linux/262903) | gpu, psu
   > I’ve been troubleshooting a rather odd issue with my small form factor PC i built several months ago and wanted to see if anyone has encountered something similar or has suggestions for further debugging. The computer consistently hard freezes approximately 4 hours and 28 minutes after boot in both Windows and Linux. It typically happens while idle, although I’ve also reproduced it during active u
 - Thu, 31 Dec 2026 | Level1Techs | [Opinion on investing in more V100s in 2027](https://forum.level1techs.com/t/opinion-on-investing-in-more-v100s-in-2027/262928) | gpu
@@ -26,6 +24,10 @@
   > Hello all, here’s a write up of me building a NAS using a 2U case. I’m a little scattered in the write-up below, but wanted to share my thoughts of this case so others can decide if they’d like it. Maybe someone will see a massive issue I overlooked? Who knows! Parts: See each section on why I chose what I did. Intel 10700 MSi B460M LSI 9305-16i 64GB DDR4 6x 4TB Seagate 7200rpm drives 4x Kingston 
 - Thu, 31 Dec 2026 | Level1Techs | [Buying advice, m4 + ryzen halo or studio 64gb](https://forum.level1techs.com/t/buying-advice-m4-ryzen-halo-or-studio-64gb/262917) | 3090
   > Hi, help me out please, loosing my mind… Have M4 Mac Mini 16GB. Afraid to buy used 3090 older than 5 years. Do I sell and buy ryzen halo or keep it with it, Do I sell and buy Studio M5 64GB, Do I do something better… Feel constrained with 16GB M4; can’t run Xcode and vscode without paging. CPU is fine. Did not try gaming; Apple eating a lot of that 256GB disk it has, waiting for external SSD to ar
+- Sat, 02 Jan 2027 | STH | [Supermicro 826 left rack ear cable](https://forums.servethehome.com/index.php?threads/supermicro-826-left-rack-ear-cable.57102/) | rack
+  > 
+- Sat, 02 Jan 2027 | Level1Techs | [What one Dell GB300 does in a week](https://forum.level1techs.com/t/what-one-dell-gb300-does-in-a-week/262976) | gpu
+  > Put Inkling 2 Mini Base behind a chat template and it never stops talking. Even with the chat format’s own tokens transplanted in, 128 replies out of 128 ran to the token limit. It is Inkling 2 Mini before any chat training, and the first use its card suggests is “character and non-assistant persona training”. We have a persona dataset, and we had station B of the first journey to train on: Dell’s
 - Fri, 01 Jan 2027 | STH | [WTB 4-8x CMP170hx or any 48GB+ vram gpu for AI server](https://forums.servethehome.com/index.php?threads/wtb-4-8x-cmp170hx-or-any-48gb-vram-gpu-for-ai-server.56988/) | gpu
   > 
 - Fri, 01 Jan 2027 | Level1Techs | [Surge Protector causing degraded PCIE link speeds?](https://forum.level1techs.com/t/surge-protector-causing-degraded-pcie-link-speeds/262965) | gpu, power usage, psu
